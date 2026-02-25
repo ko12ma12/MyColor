@@ -14,26 +14,32 @@ struct HomeTabView: View {
     var body: some View {
         NavigationStack {
             AppBackgroundView {
-                ScrollView {
-                    VStack(spacing: 24) {
-                        ClosableBannerView().padding(.bottom, 8)
-                        
-                        Button {
-                            appData.historyFilter = .oshi
-                            selectedTab = 3
-                            HapticManager.shared.selection()
-                        } label: {
-                            statusDashboardCard
-                        }.buttonStyle(ScaleButtonStyle())
-
-                        actionButtonsSection
-                        oshiEventSummaryCard
-                            .background(.ultraThinMaterial).clipShape(RoundedRectangle(cornerRadius: 16))
-                            .shadow(color: .black.opacity(0.05), radius: 4, x: 0, y: 2)
-                        
-                        Color.clear.frame(height: 50)
-                    }.padding()
-                }.scrollContentBackground(.hidden).background(Color.clear)
+                VStack(spacing: 0) {
+                    // 広告を最上部に配置
+                    ClosableBannerView()
+                    
+                    ScrollView {
+                        VStack(spacing: 24) {
+                            Button {
+                                appData.historyFilter = .oshi
+                                selectedTab = 3
+                                HapticManager.shared.selection()
+                            } label: {
+                                statusDashboardCard
+                            }
+                            
+                            actionButtonsSection
+                            oshiEventSummaryCard
+                                .background(.ultraThinMaterial).clipShape(RoundedRectangle(cornerRadius: 16))
+                                .shadow(color: .black.opacity(0.05), radius: 4, x: 0, y: 2)
+                            
+                            Color.clear.frame(height: 50)
+                        }
+                        .padding()
+                    }
+                }
+                .scrollContentBackground(.hidden)
+                .background(Color.clear)
             }
             .navigationTitle("ホーム")
             .sheet(item: $activeSheet) { item in
@@ -44,7 +50,8 @@ struct HomeTabView: View {
                 case .album: AllPhotosView().environmentObject(appData)
                 }
             }
-        }.environment(\.locale, Locale(identifier: "ja_JP"))
+        }
+        .environment(\.locale, Locale(identifier: "ja_JP"))
     }
 
     private var statusDashboardCard: some View {
