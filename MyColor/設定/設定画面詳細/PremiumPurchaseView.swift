@@ -409,7 +409,7 @@ struct SubscriptionPlanCard: View {
                                 .font(appData.theme.font(size: 11))
                                 .foregroundColor(.secondary)
                         }
-                        Text(L("premium_discount_percent", "約17%お得"))
+                        Text(L("premium_discount_percent", "約34%お得"))
                             .font(appData.theme.font(size: 11, weight: .medium))
                             .foregroundColor(.orange)
                     } else if SubscriptionManager.shared.isEligibleForTrial {
