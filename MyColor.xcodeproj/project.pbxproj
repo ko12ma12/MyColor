@@ -7,12 +7,52 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0748ABFF2ED5DBE200B9EC93 /* AllPhotosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0748ABFE2ED5DBE200B9EC93 /* AllPhotosView.swift */; };
+		C0A1FE062FA2000000AA0001 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E79357052F4B43EE00A2BBE7 /* WidgetKit.framework */; };
+		C0A1FE072FA2000000AA0001 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E79357072F4B43EE00A2BBE7 /* SwiftUI.framework */; };
+		C0A1FE082FA2000000AA0001 /* MyColorWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C0A1FE012FA2000000AA0001 /* MyColorWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E79357062F4B43EE00A2BBE7 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E79357052F4B43EE00A2BBE7 /* WidgetKit.framework */; };
+		E79357082F4B43EE00A2BBE7 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E79357072F4B43EE00A2BBE7 /* SwiftUI.framework */; };
+		E79357192F4B43F000A2BBE7 /* Live ActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E79357032F4B43EE00A2BBE7 /* Live ActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		C0A1FE092FA2000000AA0001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 076FC7EC2EBD01EC000A7CA1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C0A1FE022FA2000000AA0001;
+			remoteInfo = MyColorWidgetExtension;
+		};
+		E79357172F4B43F000A2BBE7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 076FC7EC2EBD01EC000A7CA1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E79357022F4B43EE00A2BBE7;
+			remoteInfo = "Live ActivityExtension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E793571E2F4B43F000A2BBE7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E79357192F4B43F000A2BBE7 /* Live ActivityExtension.appex in Embed Foundation Extensions */,
+				C0A1FE082FA2000000AA0001 /* MyColorWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
-		0748ABFE2ED5DBE200B9EC93 /* AllPhotosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllPhotosView.swift; sourceTree = "<group>"; };
 		076FC7F42EBD01EC000A7CA1 /* MyColor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyColor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0A1FE012FA2000000AA0001 /* MyColorWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MyColorWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E79357032F4B43EE00A2BBE7 /* Live ActivityExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Live ActivityExtension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E79357052F4B43EE00A2BBE7 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		E79357072F4B43EE00A2BBE7 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -22,6 +62,20 @@
 				Info.plist,
 			);
 			target = 076FC7F32EBD01EC000A7CA1 /* MyColor */;
+		};
+		C0A1FE0C2FA2000000AA0001 /* Exceptions for "MyColorWidget" folder in "MyColorWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C0A1FE022FA2000000AA0001 /* MyColorWidgetExtension */;
+		};
+		E793571D2F4B43F000A2BBE7 /* Exceptions for "Live Activity" folder in "Live ActivityExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E79357022F4B43EE00A2BBE7 /* Live ActivityExtension */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -34,6 +88,22 @@
 			path = MyColor;
 			sourceTree = "<group>";
 		};
+		C0A1FE0B2FA2000000AA0001 /* MyColorWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C0A1FE0C2FA2000000AA0001 /* Exceptions for "MyColorWidget" folder in "MyColorWidgetExtension" target */,
+			);
+			path = MyColorWidget;
+			sourceTree = "<group>";
+		};
+		E79357092F4B43EE00A2BBE7 /* Live Activity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E793571D2F4B43F000A2BBE7 /* Exceptions for "Live Activity" folder in "Live ActivityExtension" target */,
+			);
+			path = "Live Activity";
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -44,14 +114,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C0A1FE042FA2000000AA0001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0A1FE072FA2000000AA0001 /* SwiftUI.framework in Frameworks */,
+				C0A1FE062FA2000000AA0001 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E79357002F4B43EE00A2BBE7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E79357082F4B43EE00A2BBE7 /* SwiftUI.framework in Frameworks */,
+				E79357062F4B43EE00A2BBE7 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		076FC7EB2EBD01EC000A7CA1 = {
 			isa = PBXGroup;
 			children = (
-				0748ABFE2ED5DBE200B9EC93 /* AllPhotosView.swift */,
 				076FC7F62EBD01EC000A7CA1 /* MyColor */,
+				C0A1FE0B2FA2000000AA0001 /* MyColorWidget */,
+				E79357092F4B43EE00A2BBE7 /* Live Activity */,
+				E79357042F4B43EE00A2BBE7 /* Frameworks */,
 				076FC7F52EBD01EC000A7CA1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -60,8 +150,19 @@
 			isa = PBXGroup;
 			children = (
 				076FC7F42EBD01EC000A7CA1 /* MyColor.app */,
+				C0A1FE012FA2000000AA0001 /* MyColorWidgetExtension.appex */,
+				E79357032F4B43EE00A2BBE7 /* Live ActivityExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E79357042F4B43EE00A2BBE7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E79357052F4B43EE00A2BBE7 /* WidgetKit.framework */,
+				E79357072F4B43EE00A2BBE7 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -74,10 +175,13 @@
 				076FC7F02EBD01EC000A7CA1 /* Sources */,
 				076FC7F12EBD01EC000A7CA1 /* Frameworks */,
 				076FC7F22EBD01EC000A7CA1 /* Resources */,
+				E793571E2F4B43F000A2BBE7 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				E79357182F4B43F000A2BBE7 /* PBXTargetDependency */,
+				C0A1FE0A2FA2000000AA0001 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				076FC7F62EBD01EC000A7CA1 /* MyColor */,
@@ -89,6 +193,50 @@
 			productReference = 076FC7F42EBD01EC000A7CA1 /* MyColor.app */;
 			productType = "com.apple.product-type.application";
 		};
+		C0A1FE022FA2000000AA0001 /* MyColorWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0A1FE0F2FA2000000AA0001 /* Build configuration list for PBXNativeTarget "MyColorWidgetExtension" */;
+			buildPhases = (
+				C0A1FE032FA2000000AA0001 /* Sources */,
+				C0A1FE042FA2000000AA0001 /* Frameworks */,
+				C0A1FE052FA2000000AA0001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C0A1FE0B2FA2000000AA0001 /* MyColorWidget */,
+			);
+			name = MyColorWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = MyColorWidgetExtension;
+			productReference = C0A1FE012FA2000000AA0001 /* MyColorWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E79357022F4B43EE00A2BBE7 /* Live ActivityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E793571A2F4B43F000A2BBE7 /* Build configuration list for PBXNativeTarget "Live ActivityExtension" */;
+			buildPhases = (
+				E79356FF2F4B43EE00A2BBE7 /* Sources */,
+				E79357002F4B43EE00A2BBE7 /* Frameworks */,
+				E79357012F4B43EE00A2BBE7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E79357092F4B43EE00A2BBE7 /* Live Activity */,
+			);
+			name = "Live ActivityExtension";
+			packageProductDependencies = (
+			);
+			productName = "Live ActivityExtension";
+			productReference = E79357032F4B43EE00A2BBE7 /* Live ActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -96,11 +244,17 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2610;
+				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2610;
 				TargetAttributes = {
 					076FC7F32EBD01EC000A7CA1 = {
 						CreatedOnToolsVersion = 26.1;
+					};
+					C0A1FE022FA2000000AA0001 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					E79357022F4B43EE00A2BBE7 = {
+						CreatedOnToolsVersion = 26.2;
 					};
 				};
 			};
@@ -108,7 +262,10 @@
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				ja,
 				en,
+				ko,
+				"zh-Hant",
 				Base,
 			);
 			mainGroup = 076FC7EB2EBD01EC000A7CA1;
@@ -119,12 +276,28 @@
 			projectRoot = "";
 			targets = (
 				076FC7F32EBD01EC000A7CA1 /* MyColor */,
+				C0A1FE022FA2000000AA0001 /* MyColorWidgetExtension */,
+				E79357022F4B43EE00A2BBE7 /* Live ActivityExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		076FC7F22EBD01EC000A7CA1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C0A1FE052FA2000000AA0001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E79357012F4B43EE00A2BBE7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -138,11 +311,37 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0748ABFF2ED5DBE200B9EC93 /* AllPhotosView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C0A1FE032FA2000000AA0001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E79356FF2F4B43EE00A2BBE7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C0A1FE0A2FA2000000AA0001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C0A1FE022FA2000000AA0001 /* MyColorWidgetExtension */;
+			targetProxy = C0A1FE092FA2000000AA0001 /* PBXContainerItemProxy */;
+		};
+		E79357182F4B43F000A2BBE7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E79357022F4B43EE00A2BBE7 /* Live ActivityExtension */;
+			targetProxy = E79357172F4B43F000A2BBE7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		076FC7FD2EBD01ED000A7CA1 /* Debug */ = {
@@ -271,12 +470,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MyColor/MyColor.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = S6J6D3H667;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = MyColor/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "推し活の思い出や背景画像を設定するために写真を使用します。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -288,7 +489,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Koki.mycolor.MyColor;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -306,12 +507,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MyColor/MyColor.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = S6J6D3H667;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = MyColor/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "推し活の思い出や背景画像を設定するために写真を使用します。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -323,12 +526,138 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Koki.mycolor.MyColor;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C0A1FE0D2FA2000000AA0001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = MyColorWidget/MyColorWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = S6J6D3H667;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyColorWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MyColorWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Koki.mycolor.MyColor.Widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C0A1FE0E2FA2000000AA0001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = MyColorWidget/MyColorWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = S6J6D3H667;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyColorWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MyColorWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Koki.mycolor.MyColor.Widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E793571B2F4B43F000A2BBE7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = S6J6D3H667;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Live Activity/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Live Activity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Koki.mycolor.MyColor.Live-Activity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E793571C2F4B43F000A2BBE7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = S6J6D3H667;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Live Activity/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Live Activity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Koki.mycolor.MyColor.Live-Activity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -353,6 +682,24 @@
 			buildConfigurations = (
 				076FC8002EBD01ED000A7CA1 /* Debug */,
 				076FC8012EBD01ED000A7CA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C0A1FE0F2FA2000000AA0001 /* Build configuration list for PBXNativeTarget "MyColorWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0A1FE0D2FA2000000AA0001 /* Debug */,
+				C0A1FE0E2FA2000000AA0001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E793571A2F4B43F000A2BBE7 /* Build configuration list for PBXNativeTarget "Live ActivityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E793571B2F4B43F000A2BBE7 /* Debug */,
+				E793571C2F4B43F000A2BBE7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
