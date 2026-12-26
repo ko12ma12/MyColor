@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "date": "2027-02-01T09:00:00Z",
+      "detail": "抱き枕カバー、ボイスキーホルダー、キーキャップキーホルダーとASMRボイスがあります。受注生産で、発送は7月中旬までの予定です。",
+      "expiresAt": "2027-02-01T09:00:00Z",
+      "hasExactTime": true,
+      "id": "225F6A99-486A-593E-A0DB-D4D54C168F2D",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-26T10:05:00Z",
+      "publisher": "ホロライブプロダクション公式ショップ",
+      "shopURL": "https://shop.hololivepro.com/products/momosuzunene_agiftformymaster",
+      "sourceURL": "https://shop.hololivepro.com/products/momosuzunene_agiftformymaster",
+      "subject": "hololive.momosuzu-nene",
+      "title": "ねねメイドからのプレゼント グッズ"
+    },
+    {
       "additionalSubjectIDs": [
         "music.nogizaka46.4e2d897f30a230eb30ce",
         "music.nogizaka46.83c5539f54b26708"
@@ -95,6 +109,19 @@
       "title": "「2026年度 ANGEL EYES総会」会員3次受付"
     },
     {
+      "date": "2026-12-27T02:00:00Z",
+      "detail": "12月27日と28日のAichi Sky Expo公演で席が用意できた場合に、27日11時から販売されます。買えるのは「Ringo Jam」会員だけで、予定枚数に達すると終わります。支払いはクレジットカードのみです。",
+      "expiresAt": "2026-12-27T15:00:00Z",
+      "hasExactTime": true,
+      "id": "28C0B71E-989C-58E0-8564-77D8272DC728",
+      "kind": "event",
+      "publishedAt": "2026-12-25T15:00:00Z",
+      "publisher": "Mrs. GREEN APPLE公式",
+      "sourceURL": "https://mrsgreenapple.com/news/detail/23582",
+      "subject": "music.mrsGreenApple",
+      "title": "愛知公演 機材開放席の販売開始"
+    },
+    {
       "date": "2027-01-13T14:59:00Z",
       "detail": "3次受付に当選した人の入金期間は、1月9日13時から13日23時59分までです。",
       "expiresAt": "2027-01-13T14:59:00Z",
@@ -124,6 +151,18 @@
       "sourceURL": "https://www.p-jinriki.com/news/2026/007104.php",
       "subject": "comedy.jinrikisha.tokyo03",
       "title": "「会合03」豊本明長 休演のお知らせ"
+    },
+    {
+      "detail": "5月11日にZepp Hanedaで開かれる公演にゲストとして出演します。17時30分開場、18時30分開演です。チケットの一般発売は3月13日10時に始まります。",
+      "expiresAt": "2027-05-11T15:00:00Z",
+      "hasExactTime": false,
+      "id": "81F9C32A-2922-5AC8-884B-A1BB632C8C47",
+      "kind": "event",
+      "publishedAt": "2026-12-25T15:00:00Z",
+      "publisher": "LiSA公式",
+      "sourceURL": "https://www.lxixsxa.com/info/archive/?id=589704",
+      "subject": "music.lisaSolo",
+      "title": "女王蜂の対バンツアー「蜜蜂ナイト6」出演"
     },
     {
       "date": "2027-01-07T14:59:00Z",
@@ -258,31 +297,6 @@
       "sourceURL": "https://kusuriyanohitorigoto.jp/goods/figure",
       "subject": "kusuriya.c9413268148",
       "title": "Dollfie Dream Sister 猫猫 発売"
-    },
-    {
-      "date": "2026-12-26T02:00:00Z",
-      "detail": "ナイツが出演する「漫才の間」のチケット先行抽選が、12月26日11時からチケットぴあとFANYチケットで始まります。締切は各受付ページで確認してください。",
-      "expiresAt": "2026-12-26T15:00:00Z",
-      "hasExactTime": true,
-      "id": "0EB45B8E-4D9E-59F6-86DF-24794B41B433",
-      "kind": "event",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "publisher": "マセキ芸能社公式",
-      "sourceURL": "https://www.maseki.co.jp/news/",
-      "subject": "comedy.maseki.knights",
-      "title": "「漫才の間」先行抽選受付開始"
-    },
-    {
-      "detail": "公式通販サイトで12月26日に販売が始まります。開始時刻は、公式の本文では12時、見出しでは19時と書かれています。数に限りがある商品もあります。",
-      "expiresAt": "2026-12-26T15:00:00Z",
-      "hasExactTime": false,
-      "id": "0FB26AF5-9185-54EF-A7AB-9E094935F59B",
-      "kind": "event",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "publisher": "緑黄色社会公式",
-      "sourceURL": "https://www.ryokushaka.com/news/archive/?589726",
-      "subject": "music.ryokuoushokuShakai",
-      "title": "2026年・冬の新グッズ 通販開始"
     },
     {
       "date": "2027-04-26T09:00:00Z",
@@ -562,19 +576,6 @@
       "sourceURL": "https://mrsgreenapple.com/news/detail/23584",
       "subject": "music.mrsGreenApple",
       "title": "Ringo Jam Tour “SHADOWS” 公式グッズ 受注販売"
-    },
-    {
-      "date": "2026-12-26T01:00:00Z",
-      "detail": "12月26日10時からチケットの一般発売が始まります。公演の詳細は公式ニュースから確認できます。",
-      "expiresAt": "2026-12-26T15:00:00Z",
-      "hasExactTime": true,
-      "id": "7CF19B29-AF80-501B-88C8-9A886FB57AF4",
-      "kind": "event",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "publisher": "マセキ芸能社公式",
-      "sourceURL": "https://www.maseki.co.jp/news/",
-      "subject": "comedy.maseki.kagaya",
-      "title": "かが屋×エバース「一勝一敗」一般発売開始"
     },
     {
       "date": "2027-01-08T12:00:00Z",
@@ -1777,6 +1778,24 @@
       "title": "15周年「FAN'S PHOTO GALLERY」写真募集"
     },
     {
+      "additionalSubjectIDs": [
+        "hololive.shirakami-fubuki",
+        "hololive.ookami-mio"
+      ],
+      "date": "2027-01-12T09:00:00Z",
+      "detail": "2月13日と14日のライブに向けて、文章か画像で応援メッセージを贈れます。購入特典は、選んだメンバーがライブの感想を話すボイスです。",
+      "expiresAt": "2027-01-12T09:00:00Z",
+      "hasExactTime": true,
+      "id": "6BB8E70B-18A5-5FF9-AC9F-94D9DEEB1390",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-18T07:00:00Z",
+      "publisher": "ホロライブプロダクション公式ショップ",
+      "shopURL": "https://shop.hololivepro.com/products/ayafubumi_1stlive_hyakkaryoranayafubumi_digitalmessageboard",
+      "sourceURL": "https://shop.hololivepro.com/products/ayafubumi_1stlive_hyakkaryoranayafubumi_digitalmessageboard",
+      "subject": "hololive.nakiri-ayame",
+      "title": "AyaFubuMi 1st Live デジタルメッセージボード"
+    },
+    {
       "detail": "1月15日から2月7日まで、渋谷PARCO地下1階のGALLERY X BY PARCOで開かれます。入場は日時指定制で1,500円（税込）です。一般発売は1月5日10時から先着順です。",
       "expiresAt": "2027-02-07T15:00:00Z",
       "hasExactTime": false,
@@ -1895,6 +1914,19 @@
       "sourceURL": "https://www.sixtones.jp/news/486",
       "subject": "music.sixtones",
       "title": "「SixTONES STock」アフターコンテンツ 視聴チケット"
+    },
+    {
+      "date": "2026-12-27T14:59:00Z",
+      "detail": "新しくメンバーを1人以上追加で有料購読し、アプリ内の応募フォームから申し込むと対象になります。対象の30人から1人を選んで応募でき、各メンバー1名に当たります。",
+      "expiresAt": "2026-12-27T14:59:00Z",
+      "hasExactTime": true,
+      "id": "2F5653DD-7C51-5A52-8FB6-70DE6F4911F0",
+      "kind": "lottery",
+      "publishedAt": "2026-12-16T02:00:00Z",
+      "publisher": "乃木坂46公式",
+      "sourceURL": "https://www.nogizaka46.com/s/n46/news/detail/102506",
+      "subject": "music.nogizaka46",
+      "title": "乃木坂46メッセージ 直筆サイン入りカード抽選"
     },
     {
       "date": "2027-01-04T14:59:00Z",
@@ -2335,6 +2367,20 @@
       "title": "クリスマスボイス2026"
     },
     {
+      "date": "2027-02-15T09:00:00Z",
+      "detail": "全高約155mmの可動フィギュアです。公式ショップの購入特典として「ミオファ（ネコ）」が付きます。受注生産で、発送は10月中旬までの予定です。",
+      "expiresAt": "2027-02-15T09:00:00Z",
+      "hasExactTime": true,
+      "id": "44514E81-10C6-5442-BFD4-0FF1716A6D30",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-03T03:30:00Z",
+      "publisher": "ホロライブプロダクション公式ショップ",
+      "shopURL": "https://shop.hololivepro.com/products/ookamimio_figma",
+      "sourceURL": "https://shop.hololivepro.com/products/ookamimio_figma",
+      "subject": "hololive.ookami-mio",
+      "title": "figma 大神ミオ"
+    },
+    {
       "additionalSubjectIDs": [
         "hololive.la-darknesss",
         "hololive.takane-lui",
@@ -2430,6 +2476,20 @@
       "title": "田中裕二の野球部 2026年振り返り編"
     },
     {
+      "date": "2027-01-04T09:00:00Z",
+      "detail": "YouTubeのメンバーシップに加入している方だけが購入できます。受注生産で、発送は5月中旬までの予定です。",
+      "expiresAt": "2027-01-04T09:00:00Z",
+      "hasExactTime": true,
+      "id": "0446BF78-6B78-5F81-8C68-E1730A36F5E3",
+      "kind": "merchandise",
+      "publishedAt": "2026-11-29T14:00:00Z",
+      "publisher": "ホロライブプロダクション公式ショップ",
+      "shopURL": "https://shop.hololivepro.com/products/otonosekanade_membershiplaunch_anniversary_3rd",
+      "sourceURL": "https://shop.hololivepro.com/products/otonosekanade_membershiplaunch_anniversary_3rd",
+      "subject": "hololive.otonose-kanade",
+      "title": "音乃瀬奏 メンバーシップ3周年記念グッズ"
+    },
+    {
       "date": "2027-01-04T14:59:00Z",
       "detail": "2月26日東京ガーデンシアター。抽選申込は1月4日23:59まで。",
       "expiresAt": "2027-01-04T14:59:00Z",
@@ -2512,6 +2572,20 @@
       "title": "チャンネル登録者50万人記念グッズ"
     },
     {
+      "date": "2027-01-04T09:00:00Z",
+      "detail": "ラバーマット、ぬいぐるみキーホルダー、ルームランプなどがあります。受注生産で、発送は6月下旬までの予定です。",
+      "expiresAt": "2027-01-04T09:00:00Z",
+      "hasExactTime": true,
+      "id": "D0BE4443-28E5-52A0-83AB-15961C958D6B",
+      "kind": "merchandise",
+      "publishedAt": "2026-11-22T02:45:00Z",
+      "publisher": "ホロライブプロダクション公式ショップ",
+      "shopURL": "https://shop.hololivepro.com/products/nerissaravencroft_birthday_2026",
+      "sourceURL": "https://shop.hololivepro.com/products/nerissaravencroft_birthday_2026",
+      "subject": "hololive.nerissa-ravencroft",
+      "title": "ネリッサ・レイヴンクロフト 誕生日記念2026"
+    },
+    {
       "detail": "12月31日22:30頃より年越しカウントダウンライブを無料配信。配信時刻は予定。",
       "expiresAt": "2027-01-01T15:00:00Z",
       "hasExactTime": false,
@@ -2534,6 +2608,20 @@
       "sourceURL": "https://hololive.hololivepro.com/news/20261120-02-87/",
       "subject": "hololive",
       "title": "ホロドリ 東京駅一番街スペシャルコラボレーション"
+    },
+    {
+      "date": "2027-01-03T14:59:00Z",
+      "detail": "1月3日までに注文した分には、直筆サイン入りの生写真が無作為に入ることがあります。5枚1セットで、発送は1月上旬から順番に始まる予定です。",
+      "expiresAt": "2027-01-03T14:59:00Z",
+      "hasExactTime": true,
+      "id": "091EA2E4-CCC9-5B44-8C3E-D5126651BA88",
+      "kind": "merchandise",
+      "publishedAt": "2026-11-13T11:00:00Z",
+      "publisher": "日向坂46 OFFICIAL GOODS STORE",
+      "shopURL": "https://store.plusmember.jp/hinatazaka46/products/detail.php?product_id=116282",
+      "sourceURL": "https://store.plusmember.jp/hinatazaka46/products/detail.php?product_id=116282",
+      "subject": "music.hinatazaka46",
+      "title": "クリスマス生写真 サイン入り封入の対象期限"
     },
     {
       "detail": "1月15日に全国で公開されます。米津玄師が主題歌「こんにちはごきげんよう！」とオープニングテーマを担当します。",
@@ -2565,7 +2653,7 @@
       "title": "ハロウィンボイス2026 〜7つの甘罪〜"
     }
   ],
-  "revisionAt": "2026-12-26T11:14:00Z",
+  "revisionAt": "2026-12-26T22:36:13Z",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T22:25:12Z"
+  "updatedAt": "2026-12-26T10:19:17Z"
 }
