@@ -1,6 +1,85 @@
 {
   "entries": [
     {
+      "additionalSubjectIDs": [
+        "frieren.ce0a1e83300",
+        "frieren.c73e8627b90"
+      ],
+      "detail": "1月1日から16日まで、スマートフォン向けゲームで開かれます。フリーレンやヒンメルがお正月の衣装で登場し、ゼーリエ、ゲナウ、メトーデ、ゼンゼが初めて加わります。期間中にログインすると、コラボキャラクターを1体もらえます。",
+      "expiresAt": "2027-01-16T15:00:00Z",
+      "hasExactTime": false,
+      "id": "0765C05C-A360-5B94-AD97-18B61F226B79",
+      "kind": "event",
+      "publishedAt": "2026-12-26T15:00:00Z",
+      "publisher": "アニメ『葬送のフリーレン』公式サイト",
+      "sourceURL": "https://frieren-anime.jp/news/6513/",
+      "subject": "frieren",
+      "title": "『妖怪ウォッチ ぷにぷに』コラボ第2弾"
+    },
+    {
+      "date": "2026-12-27T14:59:00Z",
+      "detail": "Leminoで配信チケットを買った方は、専用ページからの応募が必要です。サイン入りトートバッグ、手書き似顔絵のステッカー、有明アリーナ公演の最前列チケットが当たります。ほかの配信サービスで買った方は応募しなくても抽選の対象です。",
+      "expiresAt": "2026-12-27T14:59:00Z",
+      "hasExactTime": true,
+      "id": "149CD7F3-7ACD-56CB-A07B-47184B310CD4",
+      "kind": "lottery",
+      "publishedAt": "2026-12-26T15:00:00Z",
+      "publisher": "乃木坂46公式",
+      "sourceURL": "https://www.nogizaka46.com/s/n46/news/detail/102547",
+      "subject": "music.nogizaka46",
+      "title": "「大感謝祭2026」配信チケット購入者プレゼント"
+    },
+    {
+      "date": "2027-01-10T15:00:00Z",
+      "detail": "1月11日の0時に、ストリーミングとダウンロードで配信が始まります。",
+      "expiresAt": "2027-01-11T15:00:00Z",
+      "hasExactTime": true,
+      "id": "47DB6C36-33D8-5618-9311-8FCE00A0637B",
+      "kind": "event",
+      "publishedAt": "2026-12-26T15:00:00Z",
+      "publisher": "Snow Man｜MENT RECORDING",
+      "sourceURL": "https://www.mentrecording.jp/snowman/news/detail.php?id=1138074",
+      "subject": "music.snowman",
+      "title": "新曲「PUSH!」配信開始"
+    },
+    {
+      "date": "2027-01-03T14:59:00Z",
+      "detail": "「のぎ動画プレミアムシート先行」と「モバイル会員先行」の抽選受付です。両方に申し込めますが、重複して当選することはありません。結果発表は1月8日の予定です。",
+      "expiresAt": "2027-01-03T14:59:00Z",
+      "hasExactTime": true,
+      "id": "6DA72BA1-139A-5814-A339-E2AD4C5699A8",
+      "kind": "lottery",
+      "publishedAt": "2026-12-26T15:00:00Z",
+      "publisher": "乃木坂46公式",
+      "sourceURL": "https://www.nogizaka46.com/s/n46/news/detail/102537",
+      "subject": "music.nogizaka46",
+      "title": "15th YEAR BIRTHDAY LIVE 有明アリーナ チケット先行"
+    },
+    {
+      "detail": "1月7日に、ドームツアー「ALL SUITE」の最終公演の一部を公式YouTubeチャンネルで生配信します。開始時間は後日発表されます。",
+      "expiresAt": "2027-01-07T15:00:00Z",
+      "hasExactTime": false,
+      "id": "AE32BDA1-3572-5DB7-BD8F-9655222EE0E1",
+      "kind": "event",
+      "publishedAt": "2026-12-26T15:00:00Z",
+      "publisher": "Snow Man｜MENT RECORDING",
+      "sourceURL": "https://www.mentrecording.jp/snowman/news/detail.php?id=1138073",
+      "subject": "music.snowman",
+      "title": "京セラドーム大阪公演 YouTube生配信"
+    },
+    {
+      "detail": "12月28日の年末フェスの会場で先行販売が始まります。公式オンラインストアでの販売も予定されていて、詳しい内容は後日発表されます。",
+      "expiresAt": "2026-12-28T15:00:00Z",
+      "hasExactTime": false,
+      "id": "DAA40A39-CAF7-5541-AD9C-68661DC292D3",
+      "kind": "event",
+      "publishedAt": "2026-12-26T15:00:00Z",
+      "publisher": "Aimer公式",
+      "sourceURL": "https://nightowls.aimer-official.com/news/detail/80",
+      "subject": "music.aimer",
+      "title": "新ロゴのグッズ「Aimer LOGO SERIES」先行販売"
+    },
+    {
       "date": "2027-02-01T09:00:00Z",
       "detail": "抱き枕カバー、ボイスキーホルダー、キーキャップキーホルダーとASMRボイスがあります。受注生産で、発送は7月中旬までの予定です。",
       "expiresAt": "2027-02-01T09:00:00Z",
@@ -1851,6 +1930,20 @@
     },
     {
       "date": "2026-12-28T04:00:00Z",
+      "detail": "ツアー「THE MELTING POT SESSIONS」のグッズです。JIMが描いた犬のデザインです。発送は1月下旬以降の予定です。",
+      "expiresAt": "2026-12-28T04:00:00Z",
+      "hasExactTime": true,
+      "id": "12DD99D4-5FB7-5C98-ABF0-5FA0FCB8F0BC",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-17T15:00:00Z",
+      "publisher": "THE BAWDIES公式ショップ",
+      "shopURL": "https://store.thebawdies.com/store/products/detail.php?product_id=128",
+      "sourceURL": "https://store.thebawdies.com/store/products/detail.php?product_id=128",
+      "subject": "music.theBawdies",
+      "title": "THE MELTING POT SESSIONS フェイスタオル"
+    },
+    {
+      "date": "2026-12-28T04:00:00Z",
       "detail": "JIMがデザインしたTシャツです。通販限定カラーは受注生産です。発送は1月下旬から順番に始まる予定です。",
       "expiresAt": "2026-12-28T04:00:00Z",
       "hasExactTime": true,
@@ -1876,6 +1969,76 @@
       "sourceURL": "https://store.thebawdies.com/store/products/detail.php?product_id=137",
       "subject": "music.theBawdies",
       "title": "HOT DOG RECORDS スウェット"
+    },
+    {
+      "date": "2026-12-28T04:00:00Z",
+      "detail": "ツアー「THE MELTING POT SESSIONS」のグッズです。JIMが描いた犬のキャラクターを、ゲームカセット風のアクリルにしています。発送は1月下旬以降の予定です。",
+      "expiresAt": "2026-12-28T04:00:00Z",
+      "hasExactTime": true,
+      "id": "4B2090D0-21E6-5B0C-8B27-966D52A6DD32",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-17T15:00:00Z",
+      "publisher": "THE BAWDIES公式ショップ",
+      "shopURL": "https://store.thebawdies.com/store/products/detail.php?product_id=127",
+      "sourceURL": "https://store.thebawdies.com/store/products/detail.php?product_id=127",
+      "subject": "music.theBawdies",
+      "title": "THE MELTING POT SESSIONS キーホルダー"
+    },
+    {
+      "date": "2026-12-28T04:00:00Z",
+      "detail": "ツアー「THE MELTING POT SESSIONS」のグッズです。直径約10cmで、ワッペンとしてもステッカーとしても使えます。発送は1月下旬以降の予定です。",
+      "expiresAt": "2026-12-28T04:00:00Z",
+      "hasExactTime": true,
+      "id": "585204D4-7340-519C-BF72-753F968F9456",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-17T15:00:00Z",
+      "publisher": "THE BAWDIES公式ショップ",
+      "shopURL": "https://store.thebawdies.com/store/products/detail.php?product_id=131",
+      "sourceURL": "https://store.thebawdies.com/store/products/detail.php?product_id=131",
+      "subject": "music.theBawdies",
+      "title": "エンブレムのワッペンステッカー"
+    },
+    {
+      "date": "2026-12-28T04:00:00Z",
+      "detail": "ツアー「THE MELTING POT SESSIONS」のグッズです。メンバーの新しい衣装をイメージした、幅約120cmのタオルです。発送は1月下旬以降の予定です。",
+      "expiresAt": "2026-12-28T04:00:00Z",
+      "hasExactTime": true,
+      "id": "77E94F75-65F4-5DBC-BDEE-1488037C65D6",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-17T15:00:00Z",
+      "publisher": "THE BAWDIES公式ショップ",
+      "shopURL": "https://store.thebawdies.com/store/products/detail.php?product_id=129",
+      "sourceURL": "https://store.thebawdies.com/store/products/detail.php?product_id=129",
+      "subject": "music.theBawdies",
+      "title": "新衣装モチーフのビッグタオル"
+    },
+    {
+      "date": "2026-12-28T04:00:00Z",
+      "detail": "ツアー「THE MELTING POT SESSIONS」のグッズです。シークレット1種を含む全5種です。発送は1月下旬以降の予定です。",
+      "expiresAt": "2026-12-28T04:00:00Z",
+      "hasExactTime": true,
+      "id": "9C172913-0AB6-5A9D-88E4-E3EA17CFC106",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-17T15:00:00Z",
+      "publisher": "THE BAWDIES公式ショップ",
+      "shopURL": "https://store.thebawdies.com/store/products/detail.php?product_id=132",
+      "sourceURL": "https://store.thebawdies.com/store/products/detail.php?product_id=132",
+      "subject": "music.theBawdies",
+      "title": "アクリルスタンド 新スーツver."
+    },
+    {
+      "date": "2026-12-28T04:00:00Z",
+      "detail": "ツアー「THE MELTING POT SESSIONS」のグッズです。JIMが描いた犬のキャラクターとバンドのロゴのステッカーです。発送は1月下旬以降の予定です。",
+      "expiresAt": "2026-12-28T04:00:00Z",
+      "hasExactTime": true,
+      "id": "C87D5C92-EC91-5F5B-8A08-8A9E14BFA77E",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-17T15:00:00Z",
+      "publisher": "THE BAWDIES公式ショップ",
+      "shopURL": "https://store.thebawdies.com/store/products/detail.php?product_id=130",
+      "sourceURL": "https://store.thebawdies.com/store/products/detail.php?product_id=130",
+      "subject": "music.theBawdies",
+      "title": "THE MELTING POT SESSIONS ステッカーセット"
     },
     {
       "detail": "1月9日から順次発売予定。取扱店はグッズ詳細で確認できます。発売時刻・販売終了日は未発表。",
@@ -2157,6 +2320,20 @@
     },
     {
       "date": "2027-01-18T09:00:00Z",
+      "detail": "アートボード、Tシャツ、カードポーチ、ぬいぐるみ、ボイスと、全部入りのセットがあります。グッズは受注生産で、発送は7月中旬までの予定です。",
+      "expiresAt": "2027-01-18T09:00:00Z",
+      "hasExactTime": true,
+      "id": "C6D8BC28-E612-52D3-833F-0B5182AA7FFB",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-13T01:35:00Z",
+      "publisher": "ホロライブプロダクション公式ショップ",
+      "shopURL": "https://shop.hololivepro.com/products/shiorinovella_sistershiori_sundayclearance",
+      "sourceURL": "https://shop.hololivepro.com/products/shiorinovella_sistershiori_sundayclearance",
+      "subject": "hololive.shiori-novella",
+      "title": "シオリ・ノヴェラ シスター・シオリのグッズ"
+    },
+    {
+      "date": "2027-01-18T09:00:00Z",
       "detail": "トートバッグ、ぬいぐるみキーホルダー、キャップ、ボイスと、全部入りのセットがあります。グッズは受注生産で、発送は7月中旬までの予定です。",
       "expiresAt": "2027-01-18T09:00:00Z",
       "hasExactTime": true,
@@ -2276,6 +2453,20 @@
       "sourceURL": "https://shop.hololivepro.com/products/ririkaraden_anniversary_3rd",
       "subject": "hololive.ichijou-ririka",
       "title": "りりらでん 活動3周年記念グッズ"
+    },
+    {
+      "date": "2027-01-18T09:00:00Z",
+      "detail": "表情を3種類に変えられる、高さ約10cmの可動フィギュアです。武器やBorosのパーツも付きます。受注生産で、発送は7月中旬までの予定です。",
+      "expiresAt": "2027-01-18T09:00:00Z",
+      "hasExactTime": true,
+      "id": "AA034E8F-7188-586D-BD0A-FCB646F76385",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-10T03:00:00Z",
+      "publisher": "ホロライブプロダクション公式ショップ",
+      "shopURL": "https://shop.hololivepro.com/products/ourokronii_nendoroid",
+      "sourceURL": "https://shop.hololivepro.com/products/ourokronii_nendoroid",
+      "subject": "hololive.ouro-kronii",
+      "title": "ねんどろいど オーロ・クロニー"
     },
     {
       "date": "2027-01-12T09:00:00Z",
@@ -2653,7 +2844,7 @@
       "title": "ハロウィンボイス2026 〜7つの甘罪〜"
     }
   ],
-  "revisionAt": "2026-12-26T22:36:13Z",
+  "revisionAt": "2026-12-27T10:35:00Z",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T10:19:17Z"
+  "updatedAt": "2026-12-26T22:19:07Z"
 }
