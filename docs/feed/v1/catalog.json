@@ -1,6 +1,102 @@
 {
   "entries": [
     {
+      "detail": "3月25日と26日に、東京で開かれるライブに出演します。",
+      "expiresAt": "2027-03-26T15:00:00Z",
+      "hasExactTime": false,
+      "id": "149DDC89-6151-54AC-A8A0-71A07F96406C",
+      "kind": "event",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "publisher": "フレデリック公式サイト",
+      "sourceURL": "https://frederic-official.com/news/3?range=future_event_end_time&sort=asc",
+      "subject": "music.frederic",
+      "title": "KANA-BOON「Jack in tour 2027」東京公演 出演"
+    },
+    {
+      "detail": "第3期「死滅回游 前編」の「たぴにゃんこ」が、5月下旬に発売されます。価格は2,970円です。発売元はタピオカです。",
+      "expiresAt": "2027-05-31T15:00:00Z",
+      "hasExactTime": false,
+      "id": "3678E9F4-847F-588E-9D37-476E4D426C69",
+      "kind": "event",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "publisher": "アニメ『呪術廻戦』公式サイト",
+      "sourceURL": "https://jujutsukaisen.jp/goods/goods6208.php",
+      "subject": "jujutsuKaisen",
+      "title": "たぴにゃんこ Vol.4 発売"
+    },
+    {
+      "detail": "4月2日に、愛知で開かれる対バンツアーに出演します。",
+      "expiresAt": "2027-04-02T15:00:00Z",
+      "hasExactTime": false,
+      "id": "8BF2C457-0A5D-588B-8BD8-CDDE9A37FD64",
+      "kind": "event",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "publisher": "フレデリック公式サイト",
+      "sourceURL": "https://frederic-official.com/news/3?range=future_event_end_time&sort=asc",
+      "subject": "music.frederic",
+      "title": "女王蜂主催「蜜蜂ナイト6」出演"
+    },
+    {
+      "detail": "1月1日の正午から8日11時59分まで、もう一度配信されます。Leminoプレミアムか櫻坂46パックの加入者が見られます。",
+      "expiresAt": "2027-01-08T15:00:00Z",
+      "hasExactTime": false,
+      "id": "8D3D0CA0-FD10-575F-9DEC-D03D6DFCA1ED",
+      "kind": "event",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "publisher": "櫻坂46公式サイト",
+      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
+      "subject": "music.sakurazaka46",
+      "title": "Lemino「5th TOUR 2025 “Addiction” 広島公演」再配信"
+    },
+    {
+      "detail": "2月21日に、徳島で開かれるライブに出演します。",
+      "expiresAt": "2027-02-21T15:00:00Z",
+      "hasExactTime": false,
+      "id": "981CE3D4-6CD6-5206-9639-BCFA08B605BD",
+      "kind": "event",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "publisher": "フレデリック公式サイト",
+      "sourceURL": "https://frederic-official.com/news/3?range=future_event_end_time&sort=asc",
+      "subject": "music.frederic",
+      "title": "四星球企画「ふざけてナイト」出演"
+    },
+    {
+      "detail": "2月に発売されます。価格は770円です。発売元はムービックです。",
+      "expiresAt": "2027-02-28T15:00:00Z",
+      "hasExactTime": false,
+      "id": "CDC81E26-2882-5D0D-B3DF-C78C3B063673",
+      "kind": "event",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "publisher": "アニメ『呪術廻戦』公式サイト",
+      "sourceURL": "https://jujutsukaisen.jp/goods/goods6217.php",
+      "subject": "jujutsuKaisen",
+      "title": "アクリルコースター 発売"
+    },
+    {
+      "detail": "3月1日に、東京で開かれるライブに出演します。",
+      "expiresAt": "2027-03-01T15:00:00Z",
+      "hasExactTime": false,
+      "id": "E2A995AA-261C-5222-8DC6-1C7F0190F86F",
+      "kind": "event",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "publisher": "フレデリック公式サイト",
+      "sourceURL": "https://frederic-official.com/news/3?range=future_event_end_time&sort=asc",
+      "subject": "music.frederic",
+      "title": "「MY FLAGMENT」出演"
+    },
+    {
+      "detail": "12月31日に、NHKで放送されます。",
+      "expiresAt": "2026-12-31T15:00:00Z",
+      "hasExactTime": false,
+      "id": "FC65FEEA-28E6-5DF8-8917-7240C738566B",
+      "kind": "event",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "NHK「まもなく紅白！今年もすごいぞスペシャル 2026」出演"
+    },
+    {
       "additionalSubjectIDs": [
         "hololive.otonose-kanade",
         "hololive.todoroki-hajime",
@@ -33,6 +129,19 @@
       "title": "「GRAND FINALE NIGHT」出演"
     },
     {
+      "date": "2027-01-11T14:59:00Z",
+      "detail": "1次先行の当落確認と入金の期間は、1月9日18時から11日23時59分までです。",
+      "expiresAt": "2027-01-11T14:59:00Z",
+      "hasExactTime": true,
+      "id": "06D91A06-13B1-5B1F-ACDD-315E88A370F2",
+      "kind": "payment",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "publisher": "ホロライブ公式サイト",
+      "sourceURL": "https://hololive.hololivepro.com/news/20261228-01-430/",
+      "subject": "hololive.juufuutei-raden",
+      "title": "儒烏風亭らでん トークショー 1次先行 入金"
+    },
+    {
       "detail": "1月18日から27日まで、10日間続けて開かれます。平日は19時開演、23日と24日は14時と17時の2回です。",
       "expiresAt": "2027-01-27T15:00:00Z",
       "hasExactTime": false,
@@ -43,6 +152,19 @@
       "sourceURL": "https://www.maseki.co.jp/live/",
       "subject": "comedy.maseki.kagaya",
       "title": "新春ネタ初め十日間興行「未」"
+    },
+    {
+      "date": "2027-01-23T14:59:00Z",
+      "detail": "2次先行の当落確認と入金の期間は、1月21日18時から23日23時59分までです。",
+      "expiresAt": "2027-01-23T14:59:00Z",
+      "hasExactTime": true,
+      "id": "06F7D77C-352E-5F17-9580-9EE28101F663",
+      "kind": "payment",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "publisher": "ホロライブ公式サイト",
+      "sourceURL": "https://hololive.hololivepro.com/news/20261228-01-430/",
+      "subject": "hololive.juufuutei-raden",
+      "title": "儒烏風亭らでん トークショー 2次先行 入金"
     },
     {
       "detail": "東京は1月9日と10日の11時から、宮城は16日、岩手は17日、愛知は28日、岐阜は30日の13時から販売する予定です。無料のデジタル優先券は、会場ごとに事前の受付があります。",
@@ -67,18 +189,6 @@
       "sourceURL": "https://mrsgreenapple.com/schedule/list/",
       "subject": "music.mrsGreenApple",
       "title": "「CDTVライブ！ライブ！年越しカウントダウンFes.」出演"
-    },
-    {
-      "detail": "12月28日の21時30分から放送されます。",
-      "expiresAt": "2026-12-28T15:00:00Z",
-      "hasExactTime": false,
-      "id": "1145311E-0963-5F89-AC18-8201891FA96C",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "Mrs. GREEN APPLE公式サイト",
-      "sourceURL": "https://mrsgreenapple.com/schedule/list/",
-      "subject": "music.mrsGreenApple",
-      "title": "TBS系「テレビ×ミセス」放送"
     },
     {
       "date": "2027-01-19T14:59:00Z",
@@ -130,6 +240,18 @@
       "title": "「第77回NHK紅白歌合戦」出演"
     },
     {
+      "detail": "12月31日に有明アリーナの外に3つのブースが出ます。日テレポシュレのトリュフ＆レパンや切り餅、ヨシミマートのグッズなどを販売します。あーりんカルパスのブースでは、新商品の試供品も配られます。数量には限りがあります。",
+      "expiresAt": "2026-12-31T15:00:00Z",
+      "hasExactTime": false,
+      "id": "29608689-7D3B-59D9-ABAC-F3998AD43DD8",
+      "kind": "event",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "publisher": "ももいろクローバーZ公式サイト",
+      "sourceURL": "https://www.momoclo.net/archives/news/261028_04",
+      "subject": "music.momoclo",
+      "title": "「第10回ももいろ歌合戦」会場の出店ブース"
+    },
+    {
       "additionalSubjectIDs": [
         "music.sakurazaka46.5c0f5cf651ea7d17",
         "music.sakurazaka46.8c3753e3611b5b63",
@@ -145,6 +267,18 @@
       "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
       "subject": "music.sakurazaka46.59276cbc66764fdd",
       "title": "テレビ朝日「サクラミーツ」放送"
+    },
+    {
+      "detail": "2月7日に東京国立博物館の平成館で開かれます。一部は12時、二部は15時に開演します。観覧は6,600円（税込）で、常設展の入場チケットも別に必要です。",
+      "expiresAt": "2027-02-07T15:00:00Z",
+      "hasExactTime": false,
+      "id": "2E534BCD-391E-5B6A-A528-0F58D94BB8D6",
+      "kind": "event",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "publisher": "ホロライブ公式サイト",
+      "sourceURL": "https://hololive.hololivepro.com/news/20261228-01-430/",
+      "subject": "hololive.juufuutei-raden",
+      "title": "儒烏風亭らでん 1stトークショー"
     },
     {
       "detail": "江島啓一さんとエンジニアの浦本雅史さんによる「KURANGE」が、12月31日の「NEW YEAR FESTIVAL 2027」に出演します。",
@@ -245,6 +379,19 @@
       "title": "「ぼくらのタイマン上等ツアー」"
     },
     {
+      "date": "2027-01-05T14:59:00Z",
+      "detail": "2月7日の東京国立博物館でのトークショーの抽選受付です。1人2枚まで申し込めます。結果は1月9日18時から確認できます。",
+      "expiresAt": "2027-01-05T14:59:00Z",
+      "hasExactTime": true,
+      "id": "3E54A440-5400-5792-B296-5E3940ECAD93",
+      "kind": "lottery",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "publisher": "ホロライブ公式サイト",
+      "sourceURL": "https://hololive.hololivepro.com/news/20261228-01-430/",
+      "subject": "hololive.juufuutei-raden",
+      "title": "儒烏風亭らでん トークショー 1次先行"
+    },
+    {
       "detail": "1月16日の15時30分に開演します。",
       "expiresAt": "2027-01-16T15:00:00Z",
       "hasExactTime": false,
@@ -255,18 +402,6 @@
       "sourceURL": "https://www.maseki.co.jp/live/",
       "subject": "comedy.maseki",
       "title": "マセキ芸人コレクション in 神戸 2027"
-    },
-    {
-      "detail": "12月28日の19時に、フェスティバルホールで開演します。",
-      "expiresAt": "2026-12-28T15:00:00Z",
-      "hasExactTime": false,
-      "id": "43D8C269-D3EE-5D81-94E0-A06290795C11",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "EGO-WRAPPIN'公式サイト",
-      "sourceURL": "https://www.egowrappin.com/news/2026/09/midnight-dejavu-2028.php",
-      "subject": "music.egoWrappin",
-      "title": "「Midnight Dejavu」大阪公演"
     },
     {
       "detail": "3月27日と28日に、宮城県の女川町総合運動場で開かれます。ももいろクローバーZは両日出演します。チケットは1月19日に発売の予定です。",
@@ -596,18 +731,6 @@
       "title": "よみうりランド コラボ"
     },
     {
-      "detail": "12月28日に、日本テレビ系で「年間ミュージックアワード 2026」として放送されます。",
-      "expiresAt": "2026-12-28T15:00:00Z",
-      "hasExactTime": false,
-      "id": "8DF84D7E-ACD7-50AC-86D4-EEEEFF0C838B",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "FRUITS ZIPPER公式サイト",
-      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
-      "subject": "music.fruitszipper",
-      "title": "「発表！今年イチバン聴いた歌」出演"
-    },
-    {
       "date": "2026-12-31T08:00:00Z",
       "detail": "12月31日の有明アリーナ公演のA席です。イープラスで先着順に販売します。会場での販売はありません。当日は、紙のチケットと写真付きの身分証明書が必要です。",
       "expiresAt": "2026-12-31T08:00:00Z",
@@ -793,6 +916,19 @@
       "title": "Jリーグ コラボ「J.LEAGUE PLUS ULTRA」"
     },
     {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "2月7日の東京国立博物館でのトークショーの抽選受付です。1月9日18時に始まり、1人2枚まで申し込めます。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "ACCB34E9-8DF4-5067-A705-A1D4849A76A5",
+      "kind": "lottery",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "publisher": "ホロライブ公式サイト",
+      "sourceURL": "https://hololive.hololivepro.com/news/20261228-01-430/",
+      "subject": "hololive.juufuutei-raden",
+      "title": "儒烏風亭らでん トークショー 2次先行"
+    },
+    {
       "detail": "1月11日まで開かれます。",
       "expiresAt": "2027-01-11T15:00:00Z",
       "hasExactTime": false,
@@ -839,18 +975,6 @@
       "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
       "subject": "music.fruitszipper",
       "title": "「第77回NHK紅白歌合戦」出演"
-    },
-    {
-      "detail": "12月28日に大阪で開かれるフェスに出演します。",
-      "expiresAt": "2026-12-28T15:00:00Z",
-      "hasExactTime": false,
-      "id": "BB032342-720C-59D1-AC75-F82444B580A2",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "フレデリック公式サイト",
-      "sourceURL": "https://frederic-official.com/news/3?range=future_event_end_time&sort=asc",
-      "subject": "music.frederic",
-      "title": "「FM802 RADIO CRAZY 2026」出演"
     },
     {
       "detail": "江東区、港区、品川区に勤める人が会場で名刺を見せると、ドリンクのクーポンを3枚もらえます。当日の観戦チケットが必要です。試合は19時5分に始まります。",
@@ -962,18 +1086,6 @@
       "title": "「田村保乃 卒業コンサート」イオンカード会員先行"
     },
     {
-      "detail": "12月28日に、日本テレビ系で「年間ミュージックアワード 2026」として放送されます。",
-      "expiresAt": "2026-12-28T15:00:00Z",
-      "hasExactTime": false,
-      "id": "D72534A8-DA88-5A28-8F1E-96EBA1150945",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "SEKAI NO OWARI公式サイト",
-      "sourceURL": "https://sekainoowari.jp/schedule/",
-      "subject": "music.sekaiNoOwari",
-      "title": "「発表！今年イチバン聴いた歌」出演"
-    },
-    {
       "date": "2026-12-30T20:20:00Z",
       "detail": "12月31日の朝5時20分から放送されます。",
       "expiresAt": "2026-12-31T15:00:00Z",
@@ -985,18 +1097,6 @@
       "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
       "subject": "music.sakurazaka46.677e753091cc5948",
       "title": "TBS「THE TIME,」出演"
-    },
-    {
-      "detail": "12月28日に、日本テレビ系で「年間ミュージックアワード 2026」として放送されます。",
-      "expiresAt": "2026-12-28T15:00:00Z",
-      "hasExactTime": false,
-      "id": "E283F7D7-8290-5DAF-AEAF-E6D712623EE7",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "CUTIE STREET公式サイト",
-      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
-      "subject": "music.cutiestreet",
-      "title": "「発表！今年イチバン聴いた歌」出演"
     },
     {
       "detail": "2月6日の16時に開演します。",
@@ -1061,6 +1161,19 @@
       "sourceURL": "https://sakanaction.jp/ticket/?lang=ja",
       "subject": "music.sakanaction",
       "title": "SAKANAQUARIUM 2026-2027 “透明”"
+    },
+    {
+      "date": "2027-01-06T14:59:00Z",
+      "detail": "4月3日と4日のバンテリンドーム ナゴヤ公演の抽選受付です。結果発表は1月13日17時からの予定です。",
+      "expiresAt": "2027-01-06T14:59:00Z",
+      "hasExactTime": true,
+      "id": "EDA86554-055C-5B90-B992-B8D6B5FCD7AC",
+      "kind": "lottery",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "publisher": "BE:FIRST公式サイト",
+      "sourceURL": "https://befirst.tokyo/tour/dometour2027/",
+      "subject": "music.befirst",
+      "title": "ドームツアー愛知公演 B-Town〈Resident〉会員先行"
     },
     {
       "date": "2026-12-31T14:45:00Z",
@@ -1189,18 +1302,6 @@
       "sourceURL": "https://www.mentrecording.jp/snowman/news/detail.php?id=1138073",
       "subject": "music.snowman",
       "title": "京セラドーム大阪公演 YouTube生配信"
-    },
-    {
-      "detail": "12月28日の年末フェスの会場で先行販売が始まります。公式オンラインストアでの販売も予定されていて、詳しい内容は後日発表されます。",
-      "expiresAt": "2026-12-28T15:00:00Z",
-      "hasExactTime": false,
-      "id": "DAA40A39-CAF7-5541-AD9C-68661DC292D3",
-      "kind": "event",
-      "publishedAt": "2026-12-26T15:00:00Z",
-      "publisher": "Aimer公式",
-      "sourceURL": "https://nightowls.aimer-official.com/news/detail/80",
-      "subject": "music.aimer",
-      "title": "新ロゴのグッズ「Aimer LOGO SERIES」先行販売"
     },
     {
       "date": "2027-02-01T09:00:00Z",
@@ -2378,6 +2479,20 @@
       "title": "CHANGBIN アクリルスタンド"
     },
     {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "0F4A2647-C1A2-57F0-9CA1-2884A6C46FAA",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0044",
+      "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0044",
+      "subject": "music.niziu",
+      "title": "NIZOO マルチクリップ Richu"
+    },
+    {
       "additionalSubjectIDs": [
         "music.straykids.bangchan"
       ],
@@ -2411,6 +2526,20 @@
     },
     {
       "date": "2027-01-17T14:59:00Z",
+      "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "163EA7ED-4686-5FE1-92F7-EB1C2296E551",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0028",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0028",
+      "subject": "music.straykids",
+      "title": "Stray Kids シーズングリーティング2027 キャップ"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
       "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
@@ -2422,6 +2551,20 @@
       "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0008",
       "subject": "music.twice.dahyun",
       "title": "DAHYUN ポスター"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "1ACC5F6D-0680-53C5-83DD-4411CCA76BE3",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0036",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0036",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS ケース付きバッグチャーム NAVELY"
     },
     {
       "date": "2027-01-17T14:59:00Z",
@@ -2439,6 +2582,20 @@
     },
     {
       "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "30B8A624-EEE6-5765-ADA6-560F6746290E",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0035",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0035",
+      "subject": "music.twice",
+      "title": "TWICE シーズングリーティング2027 PCケース"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
       "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
@@ -2450,6 +2607,34 @@
       "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0025",
       "subject": "music.straykids.seungmin",
       "title": "SEUNGMIN アクリルスタンド"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "411DC771-FCDC-57BA-A499-DEB87195B1CE",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0042",
+      "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0042",
+      "subject": "music.niziu",
+      "title": "NIZOO マルチクリップ RIYO"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "449556E2-E306-54B1-B1D6-DD9B8AD9E6D9",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0045",
+      "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0045",
+      "subject": "music.niziu",
+      "title": "NIZOO マルチクリップ ANO"
     },
     {
       "date": "2027-01-17T14:59:00Z",
@@ -2498,6 +2683,20 @@
       "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
+      "id": "4C2E4B2D-628B-5ECE-BD27-27D95D95F521",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0048",
+      "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0048",
+      "subject": "music.niziu",
+      "title": "NIZOO マルチクリップ Pyonpyon"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
       "id": "5382B2ED-74D8-51B6-8B7F-BAD834E9B705",
       "kind": "merchandise",
       "publishedAt": "2026-12-21T02:00:00Z",
@@ -2506,6 +2705,20 @@
       "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0020",
       "subject": "music.niziu",
       "title": "NiziU シーズングリーティング2027 クリアファイルとポスターのセット"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "53CDA67E-4063-5176-904C-443100B1ED98",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0040",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0040",
+      "subject": "music.straykids",
+      "title": "Stray Kids シーズングリーティング2027 ジャケット（L）"
     },
     {
       "date": "2027-01-17T14:59:00Z",
@@ -2551,6 +2764,20 @@
     },
     {
       "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "6A679D16-98CE-503D-85B4-7440E513C269",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0037",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0037",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS ケース付きバッグチャーム JEONGVELY"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
       "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
@@ -2576,6 +2803,34 @@
       "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0001",
       "subject": "music.twice",
       "title": "TWICE シーズングリーティング2027 ランダムトレーディングカード"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "75DCBD3C-F27F-57D7-B499-C92307202412",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0049",
+      "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0049",
+      "subject": "music.niziu",
+      "title": "NIZOO マルチクリップ KINA"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "76BAADE5-F84D-5306-906D-53FFEC6D4B13",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0029",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0029",
+      "subject": "music.straykids",
+      "title": "Stray Kids シーズングリーティング2027 PCバッグ"
     },
     {
       "date": "2027-01-17T14:59:00Z",
@@ -2607,6 +2862,76 @@
     },
     {
       "date": "2027-01-17T14:59:00Z",
+      "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "88B90DE3-DA41-59C3-BADC-880F51E6049C",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0032",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0032",
+      "subject": "music.straykids",
+      "title": "SKZOO キーホルダー Leebit"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "8C39ABD5-B730-5710-A665-8C2AF33571DA",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0043",
+      "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0043",
+      "subject": "music.niziu",
+      "title": "NIZOO マルチクリップ MAYAN"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "8C4ABDC4-6620-519C-9FAD-C9ECE2685661",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0039",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0039",
+      "subject": "music.straykids",
+      "title": "Stray Kids シーズングリーティング2027 ランダムキーホルダー"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "94FD09DF-B889-5AD9-A826-02F0F9A0D0F0",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0030",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0030",
+      "subject": "music.straykids",
+      "title": "Stray Kids シーズングリーティング2027 ステッカー"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "9B89A516-8811-581B-8873-F5278F3EE6FA",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0034",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0034",
+      "subject": "music.twice",
+      "title": "TWICE シーズングリーティング2027 トラベルポーチ"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
       "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
@@ -2621,6 +2946,104 @@
     },
     {
       "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "9DD4B693-6BDB-5572-8559-6CAAACF40986",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0027",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0027",
+      "subject": "music.twice.chaeyoung",
+      "title": "CHAEYOUNG アクリルスタンド"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "A00EBB55-9C36-5FBF-8320-8B36E19FC734",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0032",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0032",
+      "subject": "music.twice",
+      "title": "TWICE シーズングリーティング2027 コーデュロイパンツ（M・L）"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "A523BFC2-493C-51AD-9145-B53CC89A9188",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0033",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0033",
+      "subject": "music.straykids",
+      "title": "SKZOO キーホルダー DWAEKKI"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "A7F47F92-069E-5707-A9FC-7A2C0EBDDF21",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0031",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0031",
+      "subject": "music.straykids",
+      "title": "SKZOO キーホルダー Wolf Chan"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "A9AA03BA-A792-5942-8DB5-0A6471BD9A8F",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0047",
+      "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0047",
+      "subject": "music.niziu",
+      "title": "NIZOO マルチクリップ Llanu"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "A9E6D797-820C-5436-9C51-A65649FAAF2C",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0034",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0034",
+      "subject": "music.straykids",
+      "title": "SKZOO キーホルダー Jiniret"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "AB95C8C7-CCAD-5562-B620-31B3FCA81DFB",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0039",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0039",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS ケース付きバッグチャーム SAVELY"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
       "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
@@ -2632,6 +3055,34 @@
       "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0016",
       "subject": "music.niziu.mayuka",
       "title": "MAYUKA アクリルスタンド"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "CA92631A-C566-5D8F-89C2-9C1E65F55FE8",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0046",
+      "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0046",
+      "subject": "music.niziu",
+      "title": "NIZOO マルチクリップ Lucat"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "CD7DA2E0-04C1-5921-89BA-FB4E079B1962",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0028",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0028",
+      "subject": "music.twice.tzuyu",
+      "title": "TZUYU アクリルスタンド"
     },
     {
       "additionalSubjectIDs": [
@@ -2726,6 +3177,20 @@
       "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
+      "id": "E23683D3-35C1-5CB7-B0C4-F5329B07F469",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0038",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0038",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS ケース付きバッグチャーム MOVELY"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
       "id": "EA5155A5-A555-5011-9446-36FA4FA906F1",
       "kind": "merchandise",
       "publishedAt": "2026-12-21T02:00:00Z",
@@ -2734,6 +3199,20 @@
       "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0016",
       "subject": "music.twice.mina",
       "title": "MINA フォトバッジ"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "Stray Kidsの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "F68BA4B0-F054-55A0-A53F-DC489BCC79E5",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0035",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0035",
+      "subject": "music.straykids",
+      "title": "SKZOO キーホルダー HAN QUOKKA"
     },
     {
       "date": "2027-01-17T14:59:00Z",
@@ -3081,18 +3560,6 @@
       "sourceURL": "https://shop.hololivepro.com/products/houshoumarine_1-7scalefigure",
       "subject": "hololive.houshou-marine",
       "title": "1/7スケールフィギュア 再販"
-    },
-    {
-      "detail": "第358話から第366話までが、12月28日の4時から9時まで、ABEMAで無料配信されます。",
-      "expiresAt": "2026-12-28T15:00:00Z",
-      "hasExactTime": false,
-      "id": "2C8A6176-7195-57C0-BF89-7E96F0F7D933",
-      "kind": "event",
-      "publishedAt": "2026-12-17T15:00:00Z",
-      "publisher": "アニメ「BLEACH 千年血戦篇」公式サイト",
-      "sourceURL": "https://bleach-anime.com/news/?id=71957",
-      "subject": "bleach",
-      "title": "アニメ「BLEACH」最終回まで無料一挙配信"
     },
     {
       "detail": "コラボキャラクターを、ゲームの中で手に入れられます。",
@@ -4227,7 +4694,7 @@
         "comedy.grape.tyuukenritu",
         "comedy.grape.ranjyatai"
       ],
-      "detail": "1月1日はティモンディやロケット団、2日は東京ホテイソンや忠犬立ハチ高、3日はランジャタイが出演します。2日15時30分の回と3日のチケットは売り切れています。",
+      "detail": "1月1日はティモンディやロケット団、2日は東京ホテイソンや忠犬立ハチ高、3日はランジャタイが出演します。前売券が残っているのは1日15時30分の回だけで、2日と3日は完売しました。",
       "expiresAt": "2027-01-03T15:00:00Z",
       "hasExactTime": false,
       "id": "DFD91FB5-9A43-5EC8-80D4-87ECAD58C933",
@@ -4293,7 +4760,7 @@
       "title": "「紙らくパック」レシート応募キャンペーン"
     }
   ],
-  "revisionAt": "2026-12-28T10:47:42Z",
+  "revisionAt": "2026-12-28T22:40:55Z",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T10:19:11Z"
+  "updatedAt": "2026-12-28T10:33:47Z"
 }
