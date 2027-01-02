@@ -2,17 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ko12ma12.github.io/MyColor/</loc>
-    <lastmod>2026-04-12</lastmod>
-    <priority>1.0</priority>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
-    <loc>https://ko12ma12.github.io/MyColor/privacy.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <priority>0.5</priority>
+    <loc>https://ko12ma12.github.io/MyColor/en/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://ko12ma12.github.io/MyColor/ko/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://ko12ma12.github.io/MyColor/zh-hant/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://ko12ma12.github.io/MyColor/support.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <priority>0.5</priority>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://ko12ma12.github.io/MyColor/privacy.html</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
 </urlset>

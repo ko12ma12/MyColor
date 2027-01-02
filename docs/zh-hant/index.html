@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>追星記帳 MyColor | 花費、行程、官方消息一次掌握</title>
+    <meta name="description" content="MyColor 可查看支援偶像的官方消息與周邊資訊，並整理行程、回憶與花費，是專為追星族打造的記帳 App。可在iPhone與iPad上免費開始使用。">
+    <meta name="apple-itunes-app" content="app-id=6756371089">
+    <meta property="og:title" content="追星記帳 MyColor | 花費、行程、官方消息一次掌握">
+    <meta property="og:description" content="MyColor 可查看支援偶像的官方消息與周邊資訊，並整理行程、回憶與花費，是專為追星族打造的記帳 App。可在iPhone與iPad上免費開始使用。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ko12ma12.github.io/MyColor/zh-hant/">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:image" content="https://ko12ma12.github.io/MyColor/icon-512.png">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://ko12ma12.github.io/MyColor/zh-hant/">
+    <link rel="alternate" hreflang="ja" href="https://ko12ma12.github.io/MyColor/">
+    <link rel="alternate" hreflang="en" href="https://ko12ma12.github.io/MyColor/en/">
+    <link rel="alternate" hreflang="ko" href="https://ko12ma12.github.io/MyColor/ko/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://ko12ma12.github.io/MyColor/zh-hant/">
+    <link rel="alternate" hreflang="x-default" href="https://ko12ma12.github.io/MyColor/en/">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "追星記帳 MyColor", "alternateName": "MyColor", "description": "MyColor 可查看支援偶像的官方消息與周邊資訊，並整理行程、回憶與花費，是專為追星族打造的記帳 App。可在iPhone與iPad上免費開始使用。", "url": "https://ko12ma12.github.io/MyColor/zh-hant/", "installUrl": "https://apps.apple.com/tw/app/id6756371089", "image": "https://ko12ma12.github.io/MyColor/icon-512.png", "operatingSystem": "iOS 17.6, iPadOS 17.6", "applicationCategory": "LifestyleApplication", "inLanguage": ["ja", "en", "ko", "zh-Hant"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "author": {"@type": "Person", "name": "kokidev"}}</script>
+    <style>
+        :root {
+            --pink-50: #fdf2f8;
+            --pink-100: #fce7f3;
+            --pink-200: #fbcfe8;
+            --pink-300: #f9a8d4;
+            --pink-400: #f472b6;
+            --pink-500: #ec4899;
+            --pink-600: #db2777;
+            --pink-700: #be185d;
+            --silver-100: #f1f5f9;
+            --silver-200: #e2e8f0;
+            --silver-300: #cbd5e1;
+            --glass-bg: rgba(255, 255, 255, 0.72);
+            --glass-border: rgba(255, 255, 255, 0.4);
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+            --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+            --shadow-lg: 0 8px 32px rgba(0,0,0,0.1);
+            --shadow-glow: 0 0 40px rgba(236, 72, 153, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', sans-serif;
+            line-height: 1.8;
+            color: #1e293b;
+            background: #fefefe;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ===== Language Switcher ===== */
+        .lang-switcher {
+            position: fixed;
+            top: 16px;
+            right: 20px;
+            z-index: 1000;
+            display: flex;
+            gap: 2px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 4px;
+            box-shadow: var(--shadow-md);
+        }
+        .lang-switcher a {
+            border: none;
+            background: transparent;
+            padding: 6px 12px;
+            border-radius: 9px;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            color: #64748b;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            letter-spacing: 0.5px;
+        }
+        .lang-switcher a:hover { color: var(--pink-500); }
+        .lang-switcher a.active {
+            background: linear-gradient(135deg, var(--pink-500), var(--pink-600));
+            color: #fff;
+            box-shadow: 0 2px 8px rgba(236, 72, 153, 0.3);
+        }
+
+        /* ===== Hero Section ===== */
+        .hero {
+            position: relative;
+            text-align: center;
+            padding: 100px 24px 80px;
+            background: linear-gradient(160deg, #fdf2f8 0%, #fce7f3 25%, #fbcfe8 50%, #f5f3ff 75%, #eff6ff 100%);
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(236,72,153,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(168,85,247,0.06) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(30px, -20px) scale(1.05); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        .app-icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 28px;
+            box-shadow: var(--shadow-lg), var(--shadow-glow);
+            margin-bottom: 28px;
+            animation: iconEntry 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        @keyframes iconEntry {
+            from { opacity: 0; transform: scale(0.8) translateY(20px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            line-height: 1.3;
+            margin-bottom: 4px;
+            background: linear-gradient(135deg, #1e293b 0%, #475569 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeUp 0.6s 0.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        .hero .subtitle {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--pink-500);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            animation: fadeUp 0.6s 0.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        .hero .tagline {
+            font-size: 18px;
+            font-weight: 600;
+            color: #64748b;
+            margin-bottom: 36px;
+            animation: fadeUp 0.6s 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-intro {
+            font-size: 15px;
+            color: #475569;
+            max-width: 520px;
+            margin: 0 auto 32px;
+            text-align: left;
+        }
+
+        .store-button {
+            display: inline-block;
+            transition: transform 0.2s ease;
+            animation: fadeUp 0.6s 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        .store-button:hover { transform: scale(1.05); }
+        .store-button:active { transform: scale(0.98); }
+        .store-button img { height: 52px; }
+
+        /* ===== Divider Wave ===== */
+        .wave-divider {
+            width: 100%;
+            height: 60px;
+            margin-top: -1px;
+            background: linear-gradient(160deg, #fdf2f8 0%, #fce7f3 25%, #fbcfe8 50%, #f5f3ff 75%, #eff6ff 100%);
+        }
+        .wave-divider svg {
+            display: block;
+            width: 100%;
+            height: 60px;
+        }
+
+        /* ===== Container ===== */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ===== Section ===== */
+        .section {
+            padding: 72px 0;
+        }
+        .section-label {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--pink-500);
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+        .section-title {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.4;
+            margin-bottom: 16px;
+            color: #0f172a;
+        }
+        .section-desc {
+            font-size: 16px;
+            color: #64748b;
+            max-width: 520px;
+            margin: 0 auto 48px;
+            line-height: 1.9;
+        }
+        .text-center { text-align: center; }
+
+        /* ===== Feature Grid ===== */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        @media (max-width: 640px) {
+            .feature-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+        }
+        @media (max-width: 400px) {
+            .feature-grid { grid-template-columns: 1fr; }
+        }
+
+        .feature-card {
+            background: #fff;
+            border: 1px solid var(--silver-200);
+            border-radius: 20px;
+            padding: 32px 20px 28px;
+            text-align: center;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-300), var(--pink-500), #a78bfa);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--pink-200);
+        }
+        .feature-card:hover::before { opacity: 1; }
+
+        .feature-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+        }
+        .feature-icon svg {
+            width: 28px;
+            height: 28px;
+        }
+        .fi-pink { background: linear-gradient(135deg, #fce7f3, #fbcfe8); }
+        .fi-pink svg { color: #db2777; }
+        .fi-purple { background: linear-gradient(135deg, #f3e8ff, #e9d5ff); }
+        .fi-purple svg { color: #7c3aed; }
+        .fi-blue { background: linear-gradient(135deg, #dbeafe, #bfdbfe); }
+        .fi-blue svg { color: #2563eb; }
+        .fi-green { background: linear-gradient(135deg, #dcfce7, #bbf7d0); }
+        .fi-green svg { color: #16a34a; }
+        .fi-orange { background: linear-gradient(135deg, #ffedd5, #fed7aa); }
+        .fi-orange svg { color: #ea580c; }
+        .fi-rose { background: linear-gradient(135deg, #ffe4e6, #fecdd3); }
+        .fi-rose svg { color: #e11d48; }
+
+        .feature-card h3 {
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: #1e293b;
+        }
+        .feature-card p {
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.7;
+        }
+
+        /* ===== Highlights Section ===== */
+        .highlights {
+            background: linear-gradient(180deg, #fefefe 0%, var(--pink-50) 100%);
+        }
+        .highlight-row {
+            display: flex;
+            align-items: center;
+            gap: 48px;
+            margin-bottom: 64px;
+        }
+        .highlight-row:last-child { margin-bottom: 0; }
+        .highlight-row.reverse { flex-direction: row-reverse; }
+        @media (max-width: 640px) {
+            .highlight-row, .highlight-row.reverse { flex-direction: column; gap: 24px; }
+            .highlight-visual { width: 200px; }
+        }
+
+        .highlight-visual {
+            flex: 0 0 200px;
+            height: 200px;
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-md);
+        }
+        .highlight-visual svg {
+            width: 72px;
+            height: 72px;
+        }
+        .hv-1 { background: linear-gradient(135deg, #fce7f3, #f9a8d4); }
+        .hv-1 svg { color: #be185d; }
+        .hv-2 { background: linear-gradient(135deg, #ede9fe, #c4b5fd); }
+        .hv-2 svg { color: #6d28d9; }
+        .hv-3 { background: linear-gradient(135deg, #dbeafe, #93c5fd); }
+        .hv-3 svg { color: #1d4ed8; }
+
+        .highlight-text { flex: 1; }
+        .highlight-text h3 {
+            font-size: 22px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 12px;
+        }
+        .highlight-text p {
+            font-size: 15px;
+            color: #64748b;
+            line-height: 1.9;
+        }
+
+        /* ===== Stats Bar ===== */
+        .stats-bar {
+            background: linear-gradient(135deg, var(--pink-500), var(--pink-600), #a855f7);
+            padding: 48px 24px;
+            color: #fff;
+        }
+        .stats-inner {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 64px;
+            text-align: center;
+        }
+        @media (max-width: 640px) {
+            .stats-inner { gap: 32px; flex-wrap: wrap; }
+        }
+        .stat-item .stat-number {
+            font-size: 36px;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+        }
+        .stat-item .stat-label {
+            font-size: 13px;
+            font-weight: 600;
+            opacity: 0.85;
+            margin-top: 4px;
+        }
+
+        /* ===== FAQ ===== */
+        .faq-item { padding: 20px 0; border-bottom: 1px solid var(--silver-200); }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-item h3 { font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 6px; }
+        .faq-item p { font-size: 15px; color: #475569; }
+
+        /* ===== CTA Section ===== */
+        .cta-section {
+            padding: 80px 24px;
+            text-align: center;
+            background: linear-gradient(180deg, var(--pink-50) 0%, #fefefe 100%);
+        }
+        .cta-card {
+            max-width: 560px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 28px;
+            padding: 56px 40px;
+            box-shadow: var(--shadow-lg), var(--shadow-glow);
+            border: 1px solid var(--pink-100);
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--pink-400), var(--pink-500), #a78bfa);
+        }
+        .cta-card h2 {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 12px;
+            color: #0f172a;
+        }
+        .cta-card p {
+            font-size: 15px;
+            color: #64748b;
+            margin-bottom: 32px;
+        }
+        .cta-card .store-button img { height: 56px; }
+
+        /* ===== Footer ===== */
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            padding: 32px 24px 16px;
+        }
+        .footer-links a {
+            font-size: 14px;
+            font-weight: 600;
+            color: #64748b;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .footer-links a:hover { color: var(--pink-500); }
+        .footer {
+            text-align: center;
+            padding: 0 24px 48px;
+            font-size: 13px;
+            color: #cbd5e1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Language Switcher -->
+    <div class="lang-switcher">
+        <a href="../" hreflang="ja">JP</a>
+        <a href="../en/" hreflang="en">EN</a>
+        <a href="../ko/" hreflang="ko">KR</a>
+        <a href="../zh-hant/" hreflang="zh-Hant" class="active" aria-current="page">TW</a>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="../icon-512.png" width="120" height="120" alt="MyColor" class="app-icon">
+            <div class="subtitle">
+                專為推活打造的記帳App
+            </div>
+            <h1>
+                為推花的錢，<br>一目了然。
+            </h1>
+            <div class="tagline">
+                周邊、票券、粉絲俱樂部 -- 全部統整。
+            </div>
+            <p class="hero-intro">
+                MyColor 可查看支援偶像的官方消息與周邊資訊，並整理行程、回憶與花費，是專為追星族打造的記帳 App。可在iPhone與iPad上免費開始使用。
+            </p>
+            <a class="store-button" href="https://apps.apple.com/tw/app/id6756371089" target="_blank" rel="noopener">
+                <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store">
+            </a>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M0 20C360 50 720 0 1080 30C1260 45 1380 25 1440 20V60H0V20Z" fill="#fefefe"/>
+        </svg>
+    </div>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="section">
+        <div class="container text-center">
+            <span class="section-label">Features</span>
+            <h2 class="section-title">
+                聰明管理推活
+            </h2>
+            <p class="section-desc">
+                花在誰身上、花了多少。MyColor 按推分類一清二楚。
+            </p>
+
+            <div class="feature-grid">
+                <!-- Oshi Tracking -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-pink">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z"/></svg>
+                    </div>
+                    <h3>
+                        按推記帳
+                    </h3>
+                    <p>
+                        依推分開記錄支出
+                    </p>
+                </div>
+                <!-- Stats -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-purple">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z"/></svg>
+                    </div>
+                    <h3>
+                        圖表統計
+                    </h3>
+                    <p>
+                        以長條圖與分類明細呈現
+                    </p>
+                </div>
+                <!-- Calendar -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-blue">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5"/></svg>
+                    </div>
+                    <h3>
+                        推活行事曆
+                    </h3>
+                    <p>
+                        活動和支出一覽
+                    </p>
+                </div>
+                <!-- Budget -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-green">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z"/></svg>
+                    </div>
+                    <h3>
+                        預算管理
+                    </h3>
+                    <p>
+                        設定月預算防止超支
+                    </p>
+                </div>
+                <!-- Widget -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-orange">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 7.125C2.25 6.504 2.754 6 3.375 6h6c.621 0 1.125.504 1.125 1.125v3.75c0 .621-.504 1.125-1.125 1.125h-6a1.125 1.125 0 0 1-1.125-1.125v-3.75ZM14.25 8.625c0-.621.504-1.125 1.125-1.125h5.25c.621 0 1.125.504 1.125 1.125v8.25c0 .621-.504 1.125-1.125 1.125h-5.25a1.125 1.125 0 0 1-1.125-1.125v-8.25ZM3.75 16.125c0-.621.504-1.125 1.125-1.125h5.25c.621 0 1.125.504 1.125 1.125v2.25c0 .621-.504 1.125-1.125 1.125h-5.25a1.125 1.125 0 0 1-1.125-1.125v-2.25Z"/></svg>
+                    </div>
+                    <h3>
+                        桌面小工具
+                    </h3>
+                    <p>
+                        主畫面顯示推和支出
+                    </p>
+                </div>
+                <!-- Theme -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-rose">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.098 19.902a3.75 3.75 0 0 0 5.304 0l6.401-6.402M6.75 21A3.75 3.75 0 0 1 3 17.25V4.125C3 3.504 3.504 3 4.125 3h5.25c.621 0 1.125.504 1.125 1.125v4.072M6.75 21a3.75 3.75 0 0 0 3.75-3.75V8.197M6.75 21h13.125c.621 0 1.125-.504 1.125-1.125v-5.25c0-.621-.504-1.125-1.125-1.125h-4.072M10.5 8.197l2.88-2.88c.438-.439 1.15-.439 1.59 0l3.712 3.713c.44.44.44 1.152 0 1.59l-2.879 2.88M6.75 17.25h.008v.008H6.75v-.008Z"/></svg>
+                    </div>
+                    <h3>
+                        推色主題
+                    </h3>
+                    <p>
+                        用應援色自訂App
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HIGHLIGHTS ===== -->
+    <section class="section highlights">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 48px;">
+                <span class="section-label">Why MyColor</span>
+                <h2 class="section-title">
+                    讓推活更開心
+                </h2>
+            </div>
+
+            <div class="highlight-row">
+                <div class="highlight-visual hv-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0"/></svg>
+                </div>
+                <div class="highlight-text">
+                    <h3>
+                        查看推的官方消息與周邊
+                    </h3>
+                    <p>
+                        選擇支援的推，即可在首頁查看活動、抽選與付款期限、周邊等官方消息。已確定日期與時間的近期消息可加入自己的行程。提供的資訊因推而異。
+                    </p>
+                </div>
+            </div>
+
+            <div class="highlight-row reverse">
+                <div class="highlight-visual hv-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg>
+                </div>
+                <div class="highlight-text">
+                    <h3>
+                        回顧推活的回憶
+                    </h3>
+                    <p>
+                        「今年花了多少？」「去年的推活呢？」<br>留下紀錄，隨時回顧。珍貴的推活回憶不會忘記。
+                    </p>
+                </div>
+            </div>
+
+            <div class="highlight-row">
+                <div class="highlight-visual hv-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"/></svg>
+                </div>
+                <div class="highlight-text">
+                    <h3>
+                        每天在桌面見到推
+                    </h3>
+                    <p>
+                        在主畫面小工具顯示推的照片和推活支出。<br>每次打開手機，推都會迎接你。
+                    </p>
+                </div>
+            </div>
+
+            <div class="highlight-row reverse">
+                <div class="highlight-visual hv-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 0 0 4.5 4.5H18a3.75 3.75 0 0 0 1.332-7.257 3 3 0 0 0-3.758-3.848 5.25 5.25 0 0 0-10.233 2.33A4.502 4.502 0 0 0 2.25 15Z"/></svg>
+                </div>
+                <div class="highlight-text">
+                    <h3>
+                        iCloud備份好安心
+                    </h3>
+                    <p>
+                        升級Premium，即可將照片與紀錄備份到iCloud。<br>換手機後也能還原推活紀錄。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATS BAR ===== -->
+    <div class="stats-bar">
+        <div class="stats-inner">
+            <div class="stat-item">
+                <div class="stat-number">4</div>
+                <div class="stat-label">
+                    支援語言
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">6+</div>
+                <div class="stat-label">
+                    分類項目
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">50</div>
+                <div class="stat-label">
+                    免費可儲存的照片
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq">
+        <div class="container">
+            <h2 class="section-title text-center">
+                常見問題
+            </h2>
+            <div class="faq-item">
+                <h3>
+                    MyColor 是什麼樣的 App？
+                </h3>
+                <p>
+                    這是專為追星族打造的記帳 App。可以依推記錄周邊、票券、遠征等支出，並透過每月預算與統計回顧。也能保存活動行程、照片與周邊的回憶，並查看支援的推的官方消息與周邊資訊。
+                </p>
+            </div>
+            <div class="faq-item">
+                <h3>
+                    可以免費使用嗎？
+                </h3>
+                <p>
+                    可以。無需註冊帳號即可免費使用。免費方案可註冊1位推、儲存50張照片，並會顯示廣告。進階方案（月訂閱或年訂閱）可註冊多位推、無限儲存照片、使用iCloud備份，且不顯示廣告。價格請見App Store。
+                </p>
+            </div>
+            <div class="faq-item">
+                <h3>
+                    可以查看哪些推的消息？
+                </h3>
+                <p>
+                    可從偶像、音樂、動漫、遊戲、搞笑、運動、直播等類別選擇支援的推。部分推可能沒有消息或周邊資訊。清單中沒有的推，也可以自行輸入名稱註冊並記錄。
+                </p>
+            </div>
+            <div class="faq-item">
+                <h3>
+                    紀錄儲存在哪裡？
+                </h3>
+                <p>
+                    紀錄與照片儲存在您的裝置內。進階方案可備份到自己的iCloud，更換裝置後再還原。備份不會自動執行，需在設定畫面手動進行。
+                </p>
+            </div>
+            <div class="faq-item">
+                <h3>
+                    支援哪些裝置與語言？
+                </h3>
+                <p>
+                    適用於iOS 17.6以上的iPhone與iPadOS 17.6以上的iPad。沒有Android版。支援日文、英文、韓文與繁體中文。
+                </p>
+            </div>
+            <div class="faq-item">
+                <h3>
+                    這是官方App嗎？
+                </h3>
+                <p>
+                    不是。MyColor為個人開發的App，並非所列作品、藝人或販售方的官方App。消息與周邊皆附上官方網站連結，購買與申請皆在各官方網站進行。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-section">
+        <div class="cta-card">
+            <h2>
+                推活，更加開心。
+            </h2>
+            <p>
+                免費開始使用。立即下載。
+            </p>
+            <a class="store-button" href="https://apps.apple.com/tw/app/id6756371089" target="_blank" rel="noopener">
+                <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store">
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <div class="footer-links">
+        <a href="../support.html">
+            支援
+        </a>
+        <a href="../privacy.html">
+            隱私權政策
+        </a>
+    </div>
+    <div class="footer">
+        <p>&copy; 2026 kokidev. All rights reserved.</p>
+    </div>
+
+    <script>
+        // Scroll animations (Intersection Observer)
+        (function() {
+            var observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+            document.addEventListener('DOMContentLoaded', function() {
+                document.querySelectorAll('.feature-card, .highlight-row, .stat-item, .cta-card').forEach(function(el) {
+                    el.style.opacity = '0';
+                    el.style.transform = 'translateY(24px)';
+                    el.style.transition = 'opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
+                    observer.observe(el);
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

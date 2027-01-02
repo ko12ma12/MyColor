@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>덕질가계부 MyColor | 지출, 일정, 공식 소식을 한곳에</title>
+    <meta name="description" content="MyColor는 지원되는 최애의 공식 소식과 굿즈 정보를 확인하고, 일정과 추억, 쓴 돈까지 함께 정리하는 덕질 전용 가계부 앱입니다. iPhone과 iPad에서 무료로 시작할 수 있습니다.">
+    <meta name="apple-itunes-app" content="app-id=6756371089">
+    <meta property="og:title" content="덕질가계부 MyColor | 지출, 일정, 공식 소식을 한곳에">
+    <meta property="og:description" content="MyColor는 지원되는 최애의 공식 소식과 굿즈 정보를 확인하고, 일정과 추억, 쓴 돈까지 함께 정리하는 덕질 전용 가계부 앱입니다. iPhone과 iPad에서 무료로 시작할 수 있습니다.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ko12ma12.github.io/MyColor/ko/">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:image" content="https://ko12ma12.github.io/MyColor/icon-512.png">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://ko12ma12.github.io/MyColor/ko/">
+    <link rel="alternate" hreflang="ja" href="https://ko12ma12.github.io/MyColor/">
+    <link rel="alternate" hreflang="en" href="https://ko12ma12.github.io/MyColor/en/">
+    <link rel="alternate" hreflang="ko" href="https://ko12ma12.github.io/MyColor/ko/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://ko12ma12.github.io/MyColor/zh-hant/">
+    <link rel="alternate" hreflang="x-default" href="https://ko12ma12.github.io/MyColor/en/">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "덕질가계부 MyColor", "alternateName": "MyColor", "description": "MyColor는 지원되는 최애의 공식 소식과 굿즈 정보를 확인하고, 일정과 추억, 쓴 돈까지 함께 정리하는 덕질 전용 가계부 앱입니다. iPhone과 iPad에서 무료로 시작할 수 있습니다.", "url": "https://ko12ma12.github.io/MyColor/ko/", "installUrl": "https://apps.apple.com/kr/app/id6756371089", "image": "https://ko12ma12.github.io/MyColor/icon-512.png", "operatingSystem": "iOS 17.6, iPadOS 17.6", "applicationCategory": "LifestyleApplication", "inLanguage": ["ja", "en", "ko", "zh-Hant"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "author": {"@type": "Person", "name": "kokidev"}}</script>
+    <style>
+        :root {
+            --pink-50: #fdf2f8;
+            --pink-100: #fce7f3;
+            --pink-200: #fbcfe8;
+            --pink-300: #f9a8d4;
+            --pink-400: #f472b6;
+            --pink-500: #ec4899;
+            --pink-600: #db2777;
+            --pink-700: #be185d;
+            --silver-100: #f1f5f9;
+            --silver-200: #e2e8f0;
+            --silver-300: #cbd5e1;
+            --glass-bg: rgba(255, 255, 255, 0.72);
+            --glass-border: rgba(255, 255, 255, 0.4);
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+            --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+            --shadow-lg: 0 8px 32px rgba(0,0,0,0.1);
+            --shadow-glow: 0 0 40px rgba(236, 72, 153, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', sans-serif;
+            line-height: 1.8;
+            color: #1e293b;
+            background: #fefefe;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ===== Language Switcher ===== */
+        .lang-switcher {
+            position: fixed;
+            top: 16px;
+            right: 20px;
+            z-index: 1000;
+            display: flex;
+            gap: 2px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 4px;
+            box-shadow: var(--shadow-md);
+        }
+        .lang-switcher a {
+            border: none;
+            background: transparent;
+            padding: 6px 12px;
+            border-radius: 9px;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            color: #64748b;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            letter-spacing: 0.5px;
+        }
+        .lang-switcher a:hover { color: var(--pink-500); }
+        .lang-switcher a.active {
+            background: linear-gradient(135deg, var(--pink-500), var(--pink-600));
+            color: #fff;
+            box-shadow: 0 2px 8px rgba(236, 72, 153, 0.3);
+        }
+
+        /* ===== Hero Section ===== */
+        .hero {
+            position: relative;
+            text-align: center;
+            padding: 100px 24px 80px;
+            background: linear-gradient(160deg, #fdf2f8 0%, #fce7f3 25%, #fbcfe8 50%, #f5f3ff 75%, #eff6ff 100%);
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(236,72,153,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(168,85,247,0.06) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(30px, -20px) scale(1.05); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        .app-icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 28px;
+            box-shadow: var(--shadow-lg), var(--shadow-glow);
+            margin-bottom: 28px;
+            animation: iconEntry 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        @keyframes iconEntry {
+            from { opacity: 0; transform: scale(0.8) translateY(20px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            line-height: 1.3;
+            margin-bottom: 4px;
+            background: linear-gradient(135deg, #1e293b 0%, #475569 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeUp 0.6s 0.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        .hero .subtitle {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--pink-500);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            animation: fadeUp 0.6s 0.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        .hero .tagline {
+            font-size: 18px;
+            font-weight: 600;
+            color: #64748b;
+            margin-bottom: 36px;
+            animation: fadeUp 0.6s 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-intro {
+            font-size: 15px;
+            color: #475569;
+            max-width: 520px;
+            margin: 0 auto 32px;
+            text-align: left;
+        }
+
+        .store-button {
+            display: inline-block;
+            transition: transform 0.2s ease;
+            animation: fadeUp 0.6s 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        .store-button:hover { transform: scale(1.05); }
+        .store-button:active { transform: scale(0.98); }
+        .store-button img { height: 52px; }
+
+        /* ===== Divider Wave ===== */
+        .wave-divider {
+            width: 100%;
+            height: 60px;
+            margin-top: -1px;
+            background: linear-gradient(160deg, #fdf2f8 0%, #fce7f3 25%, #fbcfe8 50%, #f5f3ff 75%, #eff6ff 100%);
+        }
+        .wave-divider svg {
+            display: block;
+            width: 100%;
+            height: 60px;
+        }
+
+        /* ===== Container ===== */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ===== Section ===== */
+        .section {
+            padding: 72px 0;
+        }
+        .section-label {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--pink-500);
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+        .section-title {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.4;
+            margin-bottom: 16px;
+            color: #0f172a;
+        }
+        .section-desc {
+            font-size: 16px;
+            color: #64748b;
+            max-width: 520px;
+            margin: 0 auto 48px;
+            line-height: 1.9;
+        }
+        .text-center { text-align: center; }
+
+        /* ===== Feature Grid ===== */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        @media (max-width: 640px) {
+            .feature-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+        }
+        @media (max-width: 400px) {
+            .feature-grid { grid-template-columns: 1fr; }
+        }
+
+        .feature-card {
+            background: #fff;
+            border: 1px solid var(--silver-200);
+            border-radius: 20px;
+            padding: 32px 20px 28px;
+            text-align: center;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pink-300), var(--pink-500), #a78bfa);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--pink-200);
+        }
+        .feature-card:hover::before { opacity: 1; }
+
+        .feature-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+        }
+        .feature-icon svg {
+            width: 28px;
+            height: 28px;
+        }
+        .fi-pink { background: linear-gradient(135deg, #fce7f3, #fbcfe8); }
+        .fi-pink svg { color: #db2777; }
+        .fi-purple { background: linear-gradient(135deg, #f3e8ff, #e9d5ff); }
+        .fi-purple svg { color: #7c3aed; }
+        .fi-blue { background: linear-gradient(135deg, #dbeafe, #bfdbfe); }
+        .fi-blue svg { color: #2563eb; }
+        .fi-green { background: linear-gradient(135deg, #dcfce7, #bbf7d0); }
+        .fi-green svg { color: #16a34a; }
+        .fi-orange { background: linear-gradient(135deg, #ffedd5, #fed7aa); }
+        .fi-orange svg { color: #ea580c; }
+        .fi-rose { background: linear-gradient(135deg, #ffe4e6, #fecdd3); }
+        .fi-rose svg { color: #e11d48; }
+
+        .feature-card h3 {
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: #1e293b;
+        }
+        .feature-card p {
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.7;
+        }
+
+        /* ===== Highlights Section ===== */
+        .highlights {
+            background: linear-gradient(180deg, #fefefe 0%, var(--pink-50) 100%);
+        }
+        .highlight-row {
+            display: flex;
+            align-items: center;
+            gap: 48px;
+            margin-bottom: 64px;
+        }
+        .highlight-row:last-child { margin-bottom: 0; }
+        .highlight-row.reverse { flex-direction: row-reverse; }
+        @media (max-width: 640px) {
+            .highlight-row, .highlight-row.reverse { flex-direction: column; gap: 24px; }
+            .highlight-visual { width: 200px; }
+        }
+
+        .highlight-visual {
+            flex: 0 0 200px;
+            height: 200px;
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-md);
+        }
+        .highlight-visual svg {
+            width: 72px;
+            height: 72px;
+        }
+        .hv-1 { background: linear-gradient(135deg, #fce7f3, #f9a8d4); }
+        .hv-1 svg { color: #be185d; }
+        .hv-2 { background: linear-gradient(135deg, #ede9fe, #c4b5fd); }
+        .hv-2 svg { color: #6d28d9; }
+        .hv-3 { background: linear-gradient(135deg, #dbeafe, #93c5fd); }
+        .hv-3 svg { color: #1d4ed8; }
+
+        .highlight-text { flex: 1; }
+        .highlight-text h3 {
+            font-size: 22px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 12px;
+        }
+        .highlight-text p {
+            font-size: 15px;
+            color: #64748b;
+            line-height: 1.9;
+        }
+
+        /* ===== Stats Bar ===== */
+        .stats-bar {
+            background: linear-gradient(135deg, var(--pink-500), var(--pink-600), #a855f7);
+            padding: 48px 24px;
+            color: #fff;
+        }
+        .stats-inner {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 64px;
+            text-align: center;
+        }
+        @media (max-width: 640px) {
+            .stats-inner { gap: 32px; flex-wrap: wrap; }
+        }
+        .stat-item .stat-number {
+            font-size: 36px;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+        }
+        .stat-item .stat-label {
+            font-size: 13px;
+            font-weight: 600;
+            opacity: 0.85;
+            margin-top: 4px;
+        }
+
+        /* ===== FAQ ===== */
+        .faq-item { padding: 20px 0; border-bottom: 1px solid var(--silver-200); }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-item h3 { font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 6px; }
+        .faq-item p { font-size: 15px; color: #475569; }
+
+        /* ===== CTA Section ===== */
+        .cta-section {
+            padding: 80px 24px;
+            text-align: center;
+            background: linear-gradient(180deg, var(--pink-50) 0%, #fefefe 100%);
+        }
+        .cta-card {
+            max-width: 560px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 28px;
+            padding: 56px 40px;
+            box-shadow: var(--shadow-lg), var(--shadow-glow);
+            border: 1px solid var(--pink-100);
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--pink-400), var(--pink-500), #a78bfa);
+        }
+        .cta-card h2 {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 12px;
+            color: #0f172a;
+        }
+        .cta-card p {
+            font-size: 15px;
+            color: #64748b;
+            margin-bottom: 32px;
+        }
+        .cta-card .store-button img { height: 56px; }
+
+        /* ===== Footer ===== */
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            padding: 32px 24px 16px;
+        }
+        .footer-links a {
+            font-size: 14px;
+            font-weight: 600;
+            color: #64748b;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .footer-links a:hover { color: var(--pink-500); }
+        .footer {
+            text-align: center;
+            padding: 0 24px 48px;
+            font-size: 13px;
+            color: #cbd5e1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Language Switcher -->
+    <div class="lang-switcher">
+        <a href="../" hreflang="ja">JP</a>
+        <a href="../en/" hreflang="en">EN</a>
+        <a href="../ko/" hreflang="ko" class="active" aria-current="page">KR</a>
+        <a href="../zh-hant/" hreflang="zh-Hant">TW</a>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="../icon-512.png" width="120" height="120" alt="MyColor" class="app-icon">
+            <div class="subtitle">
+                최애 전용 가계부 앱
+            </div>
+            <h1>
+                최애에게 쓴 돈,<br>전부 한눈에.
+            </h1>
+            <div class="tagline">
+                굿즈, 티켓, 팬클럽 -- 전부 한곳에서.
+            </div>
+            <p class="hero-intro">
+                MyColor는 지원되는 최애의 공식 소식과 굿즈 정보를 확인하고, 일정과 추억, 쓴 돈까지 함께 정리하는 덕질 전용 가계부 앱입니다. iPhone과 iPad에서 무료로 시작할 수 있습니다.
+            </p>
+            <a class="store-button" href="https://apps.apple.com/kr/app/id6756371089" target="_blank" rel="noopener">
+                <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store">
+            </a>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M0 20C360 50 720 0 1080 30C1260 45 1380 25 1440 20V60H0V20Z" fill="#fefefe"/>
+        </svg>
+    </div>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="section">
+        <div class="container text-center">
+            <span class="section-label">Features</span>
+            <h2 class="section-title">
+                최애 활동을 스마트하게 관리
+            </h2>
+            <p class="section-desc">
+                누구에게, 얼마를 썼는지. MyColor로 최애별로 전부 확인.
+            </p>
+
+            <div class="feature-grid">
+                <!-- Oshi Tracking -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-pink">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z"/></svg>
+                    </div>
+                    <h3>
+                        최애별 지출
+                    </h3>
+                    <p>
+                        최애별로 지출을 나눠서 기록
+                    </p>
+                </div>
+                <!-- Stats -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-purple">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z"/></svg>
+                    </div>
+                    <h3>
+                        그래프 통계
+                    </h3>
+                    <p>
+                        막대그래프와 카테고리별 내역으로 시각화
+                    </p>
+                </div>
+                <!-- Calendar -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-blue">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5"/></svg>
+                    </div>
+                    <h3>
+                        최애 캘린더
+                    </h3>
+                    <p>
+                        이벤트와 지출을 한눈에
+                    </p>
+                </div>
+                <!-- Budget -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-green">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z"/></svg>
+                    </div>
+                    <h3>
+                        예산 관리
+                    </h3>
+                    <p>
+                        월 예산으로 과소비 방지
+                    </p>
+                </div>
+                <!-- Widget -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-orange">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 7.125C2.25 6.504 2.754 6 3.375 6h6c.621 0 1.125.504 1.125 1.125v3.75c0 .621-.504 1.125-1.125 1.125h-6a1.125 1.125 0 0 1-1.125-1.125v-3.75ZM14.25 8.625c0-.621.504-1.125 1.125-1.125h5.25c.621 0 1.125.504 1.125 1.125v8.25c0 .621-.504 1.125-1.125 1.125h-5.25a1.125 1.125 0 0 1-1.125-1.125v-8.25ZM3.75 16.125c0-.621.504-1.125 1.125-1.125h5.25c.621 0 1.125.504 1.125 1.125v2.25c0 .621-.504 1.125-1.125 1.125h-5.25a1.125 1.125 0 0 1-1.125-1.125v-2.25Z"/></svg>
+                    </div>
+                    <h3>
+                        위젯
+                    </h3>
+                    <p>
+                        홈 화면에 최애 사진과 지출 표시
+                    </p>
+                </div>
+                <!-- Theme -->
+                <div class="feature-card">
+                    <div class="feature-icon fi-rose">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.098 19.902a3.75 3.75 0 0 0 5.304 0l6.401-6.402M6.75 21A3.75 3.75 0 0 1 3 17.25V4.125C3 3.504 3.504 3 4.125 3h5.25c.621 0 1.125.504 1.125 1.125v4.072M6.75 21a3.75 3.75 0 0 0 3.75-3.75V8.197M6.75 21h13.125c.621 0 1.125-.504 1.125-1.125v-5.25c0-.621-.504-1.125-1.125-1.125h-4.072M10.5 8.197l2.88-2.88c.438-.439 1.15-.439 1.59 0l3.712 3.713c.44.44.44 1.152 0 1.59l-2.879 2.88M6.75 17.25h.008v.008H6.75v-.008Z"/></svg>
+                    </div>
+                    <h3>
+                        최애색 테마
+                    </h3>
+                    <p>
+                        멤버 컬러로 앱 커스터마이즈
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HIGHLIGHTS ===== -->
+    <section class="section highlights">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 48px;">
+                <span class="section-label">Why MyColor</span>
+                <h2 class="section-title">
+                    더 즐거운 최애 활동
+                </h2>
+            </div>
+
+            <div class="highlight-row">
+                <div class="highlight-visual hv-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0"/></svg>
+                </div>
+                <div class="highlight-text">
+                    <h3>
+                        최애의 공식 소식과 굿즈 확인
+                    </h3>
+                    <p>
+                        지원되는 최애를 선택하면 이벤트, 추첨 및 입금 마감, 굿즈에 관한 공식 소식이 홈에 표시됩니다. 날짜와 시간이 정해진 예정 소식은 내 일정에 추가할 수 있습니다. 제공되는 정보는 최애에 따라 다릅니다.
+                    </p>
+                </div>
+            </div>
+
+            <div class="highlight-row reverse">
+                <div class="highlight-visual hv-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg>
+                </div>
+                <div class="highlight-text">
+                    <h3>
+                        최애 활동의 추억을 되돌아보기
+                    </h3>
+                    <p>
+                        "올해 얼마나 썼지?" "작년 최애 활동은?"<br>기록을 남기니까 언제든 돌아볼 수 있어요.
+                    </p>
+                </div>
+            </div>
+
+            <div class="highlight-row">
+                <div class="highlight-visual hv-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"/></svg>
+                </div>
+                <div class="highlight-text">
+                    <h3>
+                        위젯으로 매일 최애를 만나다
+                    </h3>
+                    <p>
+                        홈 화면 위젯에 최애 사진과 덕질 지출을 표시.<br>스마트폰을 열 때마다 최애가 반겨줘요.
+                    </p>
+                </div>
+            </div>
+
+            <div class="highlight-row reverse">
+                <div class="highlight-visual hv-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 0 0 4.5 4.5H18a3.75 3.75 0 0 0 1.332-7.257 3 3 0 0 0-3.758-3.848 5.25 5.25 0 0 0-10.233 2.33A4.502 4.502 0 0 0 2.25 15Z"/></svg>
+                </div>
+                <div class="highlight-text">
+                    <h3>
+                        iCloud 백업으로 안심
+                    </h3>
+                    <p>
+                        프리미엄이라면 사진과 기록을 iCloud에 백업.<br>기기를 바꾼 뒤에도 기록을 복원할 수 있습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATS BAR ===== -->
+    <div class="stats-bar">
+        <div class="stats-inner">
+            <div class="stat-item">
+                <div class="stat-number">4</div>
+                <div class="stat-label">
+                    지원 언어
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">6+</div>
+                <div class="stat-label">
+                    카테고리
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">50</div>
+                <div class="stat-label">
+                    무료로 저장할 수 있는 사진
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq">
+        <div class="container">
+            <h2 class="section-title text-center">
+                자주 묻는 질문
+            </h2>
+            <div class="faq-item">
+                <h3>
+                    MyColor는 어떤 앱인가요?
+                </h3>
+                <p>
+                    덕질 전용 가계부 앱입니다. 굿즈, 티켓, 원정비 등의 지출을 최애별로 기록하고, 월 예산과 통계로 돌아볼 수 있습니다. 공연 일정, 사진, 굿즈의 추억도 함께 남기고, 지원되는 최애의 공식 소식과 굿즈 정보도 확인할 수 있습니다.
+                </p>
+            </div>
+            <div class="faq-item">
+                <h3>
+                    무료로 사용할 수 있나요?
+                </h3>
+                <p>
+                    네. 계정 등록 없이 무료로 사용할 수 있습니다. 무료 플랜은 최애 1명, 사진 50장까지이며 광고가 표시됩니다. 프리미엄(월간 또는 연간 구독)에서는 여러 최애, 무제한 사진, iCloud 백업을 사용할 수 있고 광고가 표시되지 않습니다. 가격은 App Store에서 확인할 수 있습니다.
+                </p>
+            </div>
+            <div class="faq-item">
+                <h3>
+                    어떤 최애의 소식을 볼 수 있나요?
+                </h3>
+                <p>
+                    아이돌, 음악, 애니메이션·만화, 게임, 코미디, 스포츠, 방송 장르에서 지원되는 최애를 선택할 수 있습니다. 소식이나 굿즈 정보가 없는 최애도 있습니다. 목록에 없는 최애도 이름을 직접 입력해 등록하고 기록할 수 있습니다.
+                </p>
+            </div>
+            <div class="faq-item">
+                <h3>
+                    기록은 어디에 저장되나요?
+                </h3>
+                <p>
+                    기록과 사진은 사용 중인 기기 안에 저장됩니다. 프리미엄에서는 본인의 iCloud에 백업하고 기기를 바꾼 뒤 복원할 수 있습니다. 백업은 자동이 아니며 설정 화면에서 직접 실행합니다.
+                </p>
+            </div>
+            <div class="faq-item">
+                <h3>
+                    지원하는 기기와 언어는 무엇인가요?
+                </h3>
+                <p>
+                    iOS 17.6 이상의 iPhone과 iPadOS 17.6 이상의 iPad에서 사용할 수 있습니다. Android 버전은 없습니다. 일본어, 영어, 한국어, 중국어(번체)를 지원합니다.
+                </p>
+            </div>
+            <div class="faq-item">
+                <h3>
+                    공식 앱인가요?
+                </h3>
+                <p>
+                    아니요. MyColor는 개인이 개발한 앱으로, 게재된 작품, 아티스트, 판매처의 공식 앱이 아닙니다. 소식과 굿즈에는 공식 사이트 링크가 있으며, 구매와 신청은 각 공식 사이트에서 진행됩니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-section">
+        <div class="cta-card">
+            <h2>
+                최애 활동, 더 즐겁게.
+            </h2>
+            <p>
+                무료로 시작하세요. 지금 바로 다운로드.
+            </p>
+            <a class="store-button" href="https://apps.apple.com/kr/app/id6756371089" target="_blank" rel="noopener">
+                <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store">
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <div class="footer-links">
+        <a href="../support.html">
+            지원
+        </a>
+        <a href="../privacy.html">
+            개인정보 처리방침
+        </a>
+    </div>
+    <div class="footer">
+        <p>&copy; 2026 kokidev. All rights reserved.</p>
+    </div>
+
+    <script>
+        // Scroll animations (Intersection Observer)
+        (function() {
+            var observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+            document.addEventListener('DOMContentLoaded', function() {
+                document.querySelectorAll('.feature-card, .highlight-row, .stat-item, .cta-card').forEach(function(el) {
+                    el.style.opacity = '0';
+                    el.style.transform = 'translateY(24px)';
+                    el.style.transition = 'opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
+                    observer.observe(el);
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
