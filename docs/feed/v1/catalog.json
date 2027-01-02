@@ -1,6 +1,172 @@
 {
   "entries": [
     {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "Stray Kidsの「WINTER POPUP STORE 2027」のグッズです。発送は4月下旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "095433AD-25E6-59C7-90AF-EE2EDF2C4A03",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0008",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0008",
+      "subject": "music.straykids.felix",
+      "title": "FELIX アクリルスタンド 冬のPOPUP"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "Stray Kidsの「WINTER POPUP STORE 2027」のグッズです。発送は4月下旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "118E9573-D252-57CE-A503-84D19F7BDF76",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0004",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0004",
+      "subject": "music.straykids.leeknow",
+      "title": "LEE KNOW アクリルスタンド 冬のPOPUP"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "Stray Kidsの「WINTER POPUP STORE 2027」のグッズです。発送は4月下旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "1271E549-59D2-5DC9-BEA4-F570D78833C4",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0003",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0003",
+      "subject": "music.straykids.bangchan",
+      "title": "BANG CHAN アクリルスタンド 冬のPOPUP"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "Stray Kidsの「WINTER POPUP STORE 2027」のグッズです。発送は4月下旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "1FE3F792-2880-558B-A6E6-7A4EF94F1606",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0005",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0005",
+      "subject": "music.straykids.changbin",
+      "title": "CHANGBIN アクリルスタンド 冬のPOPUP"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "Stray Kidsの「WINTER POPUP STORE 2027」のグッズです。発送は4月下旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "3C381458-C0AB-5DF2-B7BA-071F9D9D4485",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0009",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0009",
+      "subject": "music.straykids.seungmin",
+      "title": "SEUNGMIN アクリルスタンド 冬のPOPUP"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "Stray Kidsの「WINTER POPUP STORE 2027」のグッズです。発送は4月下旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "507A5FB5-F468-52E2-B215-EDB860A336AC",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0007",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0007",
+      "subject": "music.straykids.han",
+      "title": "HAN アクリルスタンド 冬のPOPUP"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "直筆サイン入りのグッズなどが当たる、はずれなしのくじです。1回550円で、会員でない人も、販売サイトに登録すると参加できます。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "76E5241C-F41B-56ED-8A6B-6B5DB680780B",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "Stray Kids公式サイト",
+      "sourceURL": "https://www.straykidsjapan.com/info/archive/?589811",
+      "subject": "music.straykids",
+      "title": "WINTER POPUP STORE 2027 オンラインくじ"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "Stray Kidsの「WINTER POPUP STORE 2027」のグッズです。発送は4月下旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "977E0DBF-4649-5AD6-97AC-B2FA4BF177A8",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0010",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0010",
+      "subject": "music.straykids.in",
+      "title": "I.N アクリルスタンド 冬のPOPUP"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "Stray Kidsの「WINTER POPUP STORE 2027」のグッズです。発送は4月下旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "9CDEE525-1A40-560B-9A29-6BED2F996E80",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0001",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0001",
+      "subject": "music.straykids",
+      "title": "WINTER POPUP STORE 2027 ランダムトレーディングカード"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "Stray Kidsの「WINTER POPUP STORE 2027」のグッズです。発送は4月下旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "D0B3C564-CFCD-55FE-B76C-C4E7E8EF0175",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0006",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0006",
+      "subject": "music.straykids.hyunjin",
+      "title": "HYUNJIN アクリルスタンド 冬のPOPUP"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "JYP JAPAN ONLINE STOREとSony Music Shopで販売中です。1回の会計で1万円買うごとにフォトカードが1枚つきます。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "E17C5941-EE7F-534A-8E17-2392479EF3C4",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "Stray Kids公式サイト",
+      "sourceURL": "https://www.straykidsjapan.com/info/archive/?589812",
+      "subject": "music.straykids",
+      "title": "WINTER POPUP STORE 2027 グッズ通販"
+    },
+    {
+      "date": "2027-01-24T14:59:00Z",
+      "detail": "Stray Kidsの「WINTER POPUP STORE 2027」のグッズです。発送は4月下旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-24T14:59:00Z",
+      "hasExactTime": true,
+      "id": "F2D3BE6E-3530-5921-8F45-D0CA0AE401FF",
+      "kind": "merchandise",
+      "publishedAt": "2027-01-02T01:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0002",
+      "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk27-wpu-0002",
+      "subject": "music.straykids",
+      "title": "WINTER POPUP STORE 2027 ランダムフォトバッジ"
+    },
+    {
       "detail": "1月29日に、SGCホール有明で開かれます。",
       "expiresAt": "2027-01-29T15:00:00Z",
       "hasExactTime": false,
@@ -115,6 +281,18 @@
       "title": "MBS「ライバルたちがめっちゃ褒めてくる！」"
     },
     {
+      "detail": "1月18日の19時から21時まで、新宿バティオスで開かれます。",
+      "expiresAt": "2027-01-18T15:00:00Z",
+      "hasExactTime": false,
+      "id": "1FAE6DE2-75FB-5C39-8646-A4CE4764E6E1",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "タイタン公式サイト",
+      "sourceURL": "https://www.titan-net.co.jp/live/",
+      "subject": "comedy.titan",
+      "title": "TITAN LIVE Rhea 1月公演"
+    },
+    {
       "additionalSubjectIDs": [
         "music.candytune",
         "music.cutiestreet",
@@ -190,6 +368,67 @@
       "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
       "subject": "music.sakurazaka46.753067514fdd4e43",
       "title": "「VOCE」3月号 掲載"
+    },
+    {
+      "detail": "1月10日に、CS放送のTBSチャンネル2で放送されます。21時30分から23時30分まで全4夜分がまとめて流れ、コブクロは第4夜に出演します。",
+      "expiresAt": "2027-01-10T15:00:00Z",
+      "hasExactTime": false,
+      "id": "3887ED00-0AD3-5A86-887A-0661BD2289A4",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "コブクロ公式サイト",
+      "sourceURL": "https://www.kobukuro.com/schedule",
+      "subject": "music.kobukuro",
+      "title": "TBS『風がはこんできたもの』出演"
+    },
+    {
+      "additionalSubjectIDs": [
+        "blueLock.c613a4eb502"
+      ],
+      "detail": "全4種のぬいぐるみが2月26日に発売されます。価格は4,400円（税込）です。",
+      "expiresAt": "2027-02-26T15:00:00Z",
+      "hasExactTime": false,
+      "id": "398C610C-2034-511D-A856-9F28B8B586B0",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "TVアニメ『ブルーロック』公式サイト",
+      "sourceURL": "https://tv.bluelock-pr.com/tv1st/goods/5008/",
+      "subject": "blueLock",
+      "title": "「ちゃむりぃ」ぬいぐるみ 発売"
+    },
+    {
+      "additionalSubjectIDs": [
+        "blueLock.c613a4eb502",
+        "blueLock.ce87281a6e2",
+        "blueLock.c46e8b9d77f"
+      ],
+      "detail": "高さ約10cmの小さなぬいぐるみで、全6種です。6月25日に発売されます。価格は1個990円（税込）で、中身は選べません。",
+      "expiresAt": "2027-06-25T15:00:00Z",
+      "hasExactTime": false,
+      "id": "3BD5E117-4FEA-5BC2-BFC4-6958BEAAF20C",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "TVアニメ『ブルーロック』公式サイト",
+      "sourceURL": "https://tv.bluelock-pr.com/tv1st/goods/5010/",
+      "subject": "blueLock",
+      "title": "「てくとも」ぬいぐるみ 発売"
+    },
+    {
+      "additionalSubjectIDs": [
+        "blueLock.c613a4eb502",
+        "blueLock.ce87281a6e2",
+        "blueLock.c46e8b9d77f"
+      ],
+      "detail": "小さいサイズのぬいぐるみで、全6種です。2月26日に発売されます。価格は1,980円（税込）です。",
+      "expiresAt": "2027-02-26T15:00:00Z",
+      "hasExactTime": false,
+      "id": "3FFC5219-A9C8-5219-BC7D-A1918A77E280",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "TVアニメ『ブルーロック』公式サイト",
+      "sourceURL": "https://tv.bluelock-pr.com/tv1st/goods/5006/",
+      "subject": "blueLock",
+      "title": "「ちゃむりぃ みに」ぬいぐるみ 発売"
     },
     {
       "detail": "1月23日に、KINTEXのHall 9Aで開かれます。",
@@ -268,6 +507,19 @@
       "title": "「SDGs推進 TGC しずおか 2027」出演"
     },
     {
+      "date": "2027-01-20T10:00:00Z",
+      "detail": "東アジアスーパーリーグのホーム試合です。1月20日19時から、アリーナ立川立飛で開かれます。U-NEXTで中継されます。",
+      "expiresAt": "2027-01-20T15:00:00Z",
+      "hasExactTime": true,
+      "id": "56637857-46E0-539F-B6FD-80A7DD7F7C1F",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "アルバルク東京公式サイト",
+      "sourceURL": "https://www.alvark-tokyo.jp/schedule/list/",
+      "subject": "sports.alvarkTokyo",
+      "title": "EASL スカイガンナーズ戦"
+    },
+    {
       "detail": "1月2日の24時（3日の0時）から放送されます。",
       "expiresAt": "2027-01-03T15:00:00Z",
       "hasExactTime": false,
@@ -295,6 +547,19 @@
       "title": "「blt graph. vol.118」掲載"
     },
     {
+      "date": "2027-01-24T06:05:00Z",
+      "detail": "ハピネスアリーナで15時5分に始まります。バスケットLIVEなどで中継されます。",
+      "expiresAt": "2027-01-24T15:00:00Z",
+      "hasExactTime": true,
+      "id": "6561F941-14E1-5A98-9292-C52C34F46815",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "アルバルク東京公式サイト",
+      "sourceURL": "https://www.alvark-tokyo.jp/schedule/list/",
+      "subject": "sports.alvarkTokyo",
+      "title": "1月24日 長崎戦（アウェー）"
+    },
+    {
       "detail": "1月23日に、幕張メッセで開かれるライブに出演します。開演は12時です。",
       "expiresAt": "2027-01-23T15:00:00Z",
       "hasExactTime": false,
@@ -305,6 +570,19 @@
       "sourceURL": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc",
       "subject": "music.saucyDog",
       "title": "「Hype Like it!」出演"
+    },
+    {
+      "date": "2027-01-13T10:00:00Z",
+      "detail": "東アジアスーパーリーグのホーム試合です。1月13日19時から、アリーナ立川立飛で開かれます。U-NEXTで中継されます。",
+      "expiresAt": "2027-01-13T15:00:00Z",
+      "hasExactTime": true,
+      "id": "662C938E-97D0-51EB-A334-5E8F74FDE1ED",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "アルバルク東京公式サイト",
+      "sourceURL": "https://www.alvark-tokyo.jp/schedule/list/",
+      "subject": "sports.alvarkTokyo",
+      "title": "EASL ゴーストホークス戦"
     },
     {
       "detail": "3月12日に、SGCホール有明で開かれるChevonとの2マンライブです。開演は19時の予定です。",
@@ -365,6 +643,18 @@
       "sourceURL": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
       "subject": "music.goGoVanillas",
       "title": "「ツタロックフェス2027」出演"
+    },
+    {
+      "detail": "アダストリアみとアリーナで、両日とも15時5分に始まります。バスケットLIVEなどで中継されます。",
+      "expiresAt": "2027-01-31T15:00:00Z",
+      "hasExactTime": false,
+      "id": "7FB936A1-9811-5B8F-8F29-31F73BB547B0",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "アルバルク東京公式サイト",
+      "sourceURL": "https://www.alvark-tokyo.jp/schedule/list/",
+      "subject": "sports.alvarkTokyo",
+      "title": "1月30日・31日 茨城戦（アウェー）"
     },
     {
       "detail": "3月16日18時30分に、Zepp Hanedaで開演します。",
@@ -477,6 +767,19 @@
       "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
       "subject": "music.cutiestreet",
       "title": "NHK「生放送！紅白歌合戦お正月スペシャル」"
+    },
+    {
+      "date": "2027-01-07T09:00:00Z",
+      "detail": "1月7日18時から、メンバー総出演で「マリオカート ワールド」の腕前を競う生配信があります。",
+      "expiresAt": "2027-01-07T15:00:00Z",
+      "hasExactTime": true,
+      "id": "B816AEE9-C158-5741-9905-BEABA46F8751",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "櫻坂46公式サイト",
+      "sourceURL": "https://sakurazaka46.com/s/s46/news/detail/M02280",
+      "subject": "music.sakurazaka46",
+      "title": "櫻坂チャンネル 新春生配信"
     },
     {
       "detail": "1月24日に、TEAM KAWAII LAB.の「5EVER KAWAII♡」の発売を記念して、ベルサール渋谷ガーデンで開かれます。",
@@ -601,6 +904,19 @@
       "sourceURL": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
       "subject": "music.goGoVanillas",
       "title": "九州全県ツアー「BACK HOME TOUR 2027」"
+    },
+    {
+      "date": "2027-01-03T12:50:00Z",
+      "detail": "1月3日の21時50分から放送されます。",
+      "expiresAt": "2027-01-03T15:00:00Z",
+      "hasExactTime": true,
+      "id": "FD3C548A-E503-5FD4-958A-A9A9BD2825BA",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "日向坂46公式サイト",
+      "sourceURL": "https://www.hinatazaka46.com/s/official/news/detail/M02878",
+      "subject": "music.hinatazaka46.6b636e9053f8967d5b50",
+      "title": "NHK「明鏡止水」出演"
     },
     {
       "detail": "1月5日に放送されます。",
@@ -736,6 +1052,20 @@
       "sourceURL": "https://aespa-official.jp/news/myj-specialkit2026/",
       "subject": "music.aespa",
       "title": "「MY-J」会員限定フォトカードセットほか 受注販売"
+    },
+    {
+      "date": "2027-02-01T09:00:00Z",
+      "detail": "アクリルスタンド、どんぶりとお箸のセット、プラコップ、ぬいぐるみキーホルダーと、全部入りのセットがあります。受注生産で、発送は7月上旬までの予定です。",
+      "expiresAt": "2027-02-01T09:00:00Z",
+      "hasExactTime": true,
+      "id": "B837817E-1AFE-5E07-B7CC-AE5174FAA578",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-29T13:00:00Z",
+      "publisher": "ホロライブプロダクション公式ショップ",
+      "shopURL": "https://shop.hololivepro.com/products/tsunomakiwatame_anniversary_7th",
+      "sourceURL": "https://shop.hololivepro.com/products/tsunomakiwatame_anniversary_7th",
+      "subject": "hololive.tsunomaki-watame",
+      "title": "角巻わため 活動7周年記念グッズ"
     },
     {
       "detail": "3月25日と26日に、東京で開かれるライブに出演します。",
@@ -1365,6 +1695,18 @@
       "title": "儒烏風亭らでん トークショー 2次先行"
     },
     {
+      "detail": "1月11日まで開かれます。",
+      "expiresAt": "2027-01-11T15:00:00Z",
+      "hasExactTime": false,
+      "id": "AE4CB948-FA78-5C9B-887F-BD3DF22D1D92",
+      "kind": "event",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "publisher": "アニメ「薬屋のひとりごと」公式サイト",
+      "sourceURL": "https://kusuriyanohitorigoto.jp/news/3688/",
+      "subject": "kusuriya",
+      "title": "POP UP STORE ～宴～ 栄ロフト"
+    },
+    {
       "detail": "1月20日に受付が始まります。キービジュアルには、常闇や芦戸、葉隠など9人が加わりました。",
       "expiresAt": "2027-01-20T15:00:00Z",
       "hasExactTime": false,
@@ -1387,6 +1729,18 @@
       "sourceURL": "https://www.alvark-tokyo.jp/news/detail/id=24888",
       "subject": "sports.alvarkTokyo",
       "title": "1月27日 富山戦「近隣企業応援企画」"
+    },
+    {
+      "detail": "1月12日まで開かれます。",
+      "expiresAt": "2027-01-12T15:00:00Z",
+      "hasExactTime": false,
+      "id": "C0C9DDB4-B616-55A2-A9A0-D79D19B3859A",
+      "kind": "event",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "publisher": "アニメ「薬屋のひとりごと」公式サイト",
+      "sourceURL": "https://kusuriyanohitorigoto.jp/news/3688/",
+      "subject": "kusuriya",
+      "title": "POP UP STORE ～宴～ 渋谷ロフト"
     },
     {
       "detail": "2027年10月に放送が始まります。",
@@ -2670,6 +3024,20 @@
       "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
+      "id": "08FA690E-D426-5694-BEFD-18976ADD7F87",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0049",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0049",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS ミラーキーホルダー MINI JIVELY"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
       "id": "09211BEC-30A9-5C6F-BE4C-AD6A603006AE",
       "kind": "merchandise",
       "publishedAt": "2026-12-21T02:00:00Z",
@@ -2740,6 +3108,20 @@
       "title": "NIZOO マルチクリップ Richu"
     },
     {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "0F745D78-1E6D-53F1-82AD-8EA1387537DB",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0042",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0042",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS バッグチャーム DAVELY"
+    },
+    {
       "additionalSubjectIDs": [
         "music.straykids.bangchan"
       ],
@@ -2804,6 +3186,20 @@
       "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
+      "id": "1AA61BFA-A689-5E92-8FF9-201F3FBFA222",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0041",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0041",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS バッグチャーム MIVELY"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
       "id": "1ACC5F6D-0680-53C5-83DD-4411CCA76BE3",
       "kind": "merchandise",
       "publishedAt": "2026-12-21T02:00:00Z",
@@ -2812,6 +3208,20 @@
       "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0036",
       "subject": "music.twice",
       "title": "TWICE LOVELYS ケース付きバッグチャーム NAVELY"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "24B43161-5E4E-5814-915D-CE7E593FAF08",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0040",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0040",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS バッグチャーム JIVELY"
     },
     {
       "date": "2027-01-17T14:59:00Z",
@@ -2938,6 +3348,20 @@
       "sourceURL": "https://jypj-store.com/collections/niziu-official-goods/products/nz26-wia-0048",
       "subject": "music.niziu",
       "title": "NIZOO マルチクリップ Pyonpyon"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "4F83E57D-5639-536C-B504-1A608F514C35",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0048",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0048",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS ミラーキーホルダー MINI SAVELY"
     },
     {
       "date": "2027-01-17T14:59:00Z",
@@ -3084,6 +3508,20 @@
       "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
+      "id": "77999BE9-B2CE-5501-A637-83D3F10EF0B3",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0043",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0043",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS バッグチャーム CHAENGVELY"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
       "id": "79A44D28-FA8F-5A58-98A7-9214C0FE4162",
       "kind": "merchandise",
       "publishedAt": "2026-12-21T02:00:00Z",
@@ -3092,6 +3530,20 @@
       "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0014",
       "subject": "music.twice.sana",
       "title": "SANA フォトバッジ"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "7D5DC59F-8EC9-5C24-9B92-B9B4203FDD91",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0044",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0044",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS バッグチャーム TZUVELY"
     },
     {
       "date": "2027-01-17T14:59:00Z",
@@ -3305,6 +3757,20 @@
     },
     {
       "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "AFD97BDF-1B03-5543-9FC9-5400F9E7A118",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0045",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0045",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS ミラーキーホルダー MINI NAVELY"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
       "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
@@ -3393,6 +3859,20 @@
     },
     {
       "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "D8CD7656-9275-5709-AB6E-ED951A858114",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0046",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0046",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS ミラーキーホルダー MINI JEONGVELY"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
       "detail": "NiziUの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
       "expiresAt": "2027-01-17T14:59:00Z",
       "hasExactTime": true,
@@ -3418,6 +3898,20 @@
       "sourceURL": "https://jypj-store.com/collections/stray-kids-official-goods/products/sk26-sgw-0024",
       "subject": "music.straykids.felix",
       "title": "FELIX アクリルスタンド"
+    },
+    {
+      "date": "2027-01-17T14:59:00Z",
+      "detail": "TWICEの「JAPAN SEASON'S GREETINGS 2027」のグッズです。発送は4月中旬以降の予定です。数に限りがあり、なくなると終了します。",
+      "expiresAt": "2027-01-17T14:59:00Z",
+      "hasExactTime": true,
+      "id": "DFEE9AA9-2D03-5913-A59E-AFD251F7FCBF",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "publisher": "JYP JAPAN ONLINE STORE",
+      "shopURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0047",
+      "sourceURL": "https://jypj-store.com/collections/twice-official-goods/products/tw26-cha-0047",
+      "subject": "music.twice",
+      "title": "TWICE LOVELYS ミラーキーホルダー MINI MOVELY"
     },
     {
       "date": "2027-01-17T14:59:00Z",
@@ -4921,7 +5415,7 @@
       "title": "「紙らくパック」レシート応募キャンペーン"
     }
   ],
-  "revisionAt": "2027-01-02T00:29:37Z",
+  "revisionAt": "2027-01-02T10:41:20Z",
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T00:01:35Z"
+  "updatedAt": "2027-01-02T10:19:34Z"
 }
