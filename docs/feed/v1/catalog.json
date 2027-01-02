@@ -1,6 +1,743 @@
 {
   "entries": [
     {
+      "detail": "1月29日に、SGCホール有明で開かれます。",
+      "expiresAt": "2027-01-29T15:00:00Z",
+      "hasExactTime": false,
+      "id": "00D76A75-4AF7-5818-BBD1-6E4FFD2E7108",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet.sakuraba",
+      "title": "桜庭遥花 生誕祭 2027"
+    },
+    {
+      "detail": "1月31日に出演します。",
+      "expiresAt": "2027-01-31T15:00:00Z",
+      "hasExactTime": false,
+      "id": "03DED396-E9EB-5254-82EF-8F5BAC7B6FEF",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "櫻坂46公式サイト",
+      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
+      "subject": "music.sakurazaka46",
+      "title": "「FUKUOKA MUSIC FES.2027」出演"
+    },
+    {
+      "detail": "1月16日と17日に、LaLa arena TOKYO-BAYで開かれます。",
+      "expiresAt": "2027-01-17T15:00:00Z",
+      "hasExactTime": false,
+      "id": "08459335-BA8F-5243-BB33-8ABF4169681A",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "FRUITS ZIPPER公式サイト",
+      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
+      "subject": "music.fruitszipper",
+      "title": "「お正月ZIPPER！2027」"
+    },
+    {
+      "additionalSubjectIDs": [
+        "music.candytune",
+        "music.cutiestreet",
+        "music.sweetsteady",
+        "music.morestar"
+      ],
+      "detail": "1月30日と31日に、セキスイハイムスーパーアリーナで開かれます。",
+      "expiresAt": "2027-01-31T15:00:00Z",
+      "hasExactTime": false,
+      "id": "0CA8F959-FBE8-5D3F-A48A-91CEC8D9CA58",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "FRUITS ZIPPER公式サイト",
+      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
+      "subject": "music.fruitszipper",
+      "title": "KAWAII LAB. 5周年ツアー 宮城公演"
+    },
+    {
+      "detail": "1月20日の放送に、真中まなさんが出演します。",
+      "expiresAt": "2027-01-20T15:00:00Z",
+      "hasExactTime": false,
+      "id": "11524907-884C-54EC-96CE-8EC72C10B3D3",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "FRUITS ZIPPER公式サイト",
+      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
+      "subject": "music.fruitszipper",
+      "title": "テレビ朝日「くりぃむクイズ ミラクル9」"
+    },
+    {
+      "detail": "1月18日に開かれる誕生日のライブです。",
+      "expiresAt": "2027-01-18T15:00:00Z",
+      "hasExactTime": false,
+      "id": "1791066B-D543-5EC5-9017-7C70E682D981",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "SWEET STEADY公式サイト",
+      "sourceURL": "https://sweetsteady.asobisystem.com/live_information/schedule/list",
+      "subject": "music.sweetsteady.otoi",
+      "title": "音井結衣 BIRTHDAY LIVE 2027"
+    },
+    {
+      "detail": "1月7日に開かれる誕生日のライブです。",
+      "expiresAt": "2027-01-07T15:00:00Z",
+      "hasExactTime": false,
+      "id": "17E174FD-1177-52CB-A5CB-323F7699297C",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "SWEET STEADY公式サイト",
+      "sourceURL": "https://sweetsteady.asobisystem.com/live_information/schedule/list",
+      "subject": "music.sweetsteady.okuda",
+      "title": "奥田彩友 BIRTHDAY LIVE 2027"
+    },
+    {
+      "detail": "3月10日に、豊洲PITで開かれるライブに出演します。ハンブレッダーズと共演します。",
+      "expiresAt": "2027-03-10T15:00:00Z",
+      "hasExactTime": false,
+      "id": "1987C666-C415-5C9D-A08E-484EB0359E0A",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "go!go!vanillas公式サイト",
+      "sourceURL": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
+      "subject": "music.goGoVanillas",
+      "title": "「MY FLAGMENT」出演"
+    },
+    {
+      "detail": "1月27日に放送される、アイドルどうしが褒め合う特別番組です。",
+      "expiresAt": "2027-01-27T15:00:00Z",
+      "hasExactTime": false,
+      "id": "19AB191C-B6BF-5AA0-AF9A-DD914E7DB58B",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "MBS「ライバルたちがめっちゃ褒めてくる！」"
+    },
+    {
+      "additionalSubjectIDs": [
+        "music.candytune",
+        "music.cutiestreet",
+        "music.sweetsteady"
+      ],
+      "detail": "1月10日に、ツインメッセ静岡で開かれます。",
+      "expiresAt": "2027-01-10T15:00:00Z",
+      "hasExactTime": false,
+      "id": "22919B7C-7F98-5452-ACF5-324F7E91DC24",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "FRUITS ZIPPER公式サイト",
+      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
+      "subject": "music.fruitszipper",
+      "title": "KAWAII LAB. COLLECTION SHIZUOKA 2027"
+    },
+    {
+      "detail": "1月12日に放送される、アイドルどうしが褒め合う特別番組です。",
+      "expiresAt": "2027-01-12T15:00:00Z",
+      "hasExactTime": false,
+      "id": "257A31D7-F1D3-5887-85D9-A2FC6026991E",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "FRUITS ZIPPER公式サイト",
+      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
+      "subject": "music.fruitszipper",
+      "title": "MBS「ライバルたちがめっちゃ褒めてくる！」"
+    },
+    {
+      "detail": "1月14日に発売される雑誌に載ります。",
+      "expiresAt": "2027-01-14T15:00:00Z",
+      "hasExactTime": false,
+      "id": "25A77BE7-6E51-5782-8BBA-1708E0917C5D",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "「ぴあMUSIC COMPLEX Vol.42」掲載"
+    },
+    {
+      "detail": "3月13日に、AICHI SKY EXPOで開かれるライブに出演します。",
+      "expiresAt": "2027-03-13T15:00:00Z",
+      "hasExactTime": false,
+      "id": "26B292C4-4C53-5F74-8CC8-1947DF756AF6",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "go!go!vanillas公式サイト",
+      "sourceURL": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
+      "subject": "music.goGoVanillas",
+      "title": "「RUMBLE×JAG 2027」出演"
+    },
+    {
+      "detail": "1月16日に愛知で開かれる「ALL-STAR GAME WEEKEND 2027」のイベントに出演します。",
+      "expiresAt": "2027-01-16T15:00:00Z",
+      "hasExactTime": false,
+      "id": "2C69837F-6A0B-58EE-96FC-23BB6E69D5A6",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CANDY TUNE公式サイト",
+      "sourceURL": "https://candytune.asobisystem.com/live_information/schedule/list",
+      "subject": "music.candytune",
+      "title": "B.LEAGUE オールスター DAY2 出演"
+    },
+    {
+      "detail": "1月22日発売の雑誌に載ります。",
+      "expiresAt": "2027-01-22T15:00:00Z",
+      "hasExactTime": false,
+      "id": "2D175D96-73C0-518E-AD82-656B476C09EF",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "櫻坂46公式サイト",
+      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
+      "subject": "music.sakurazaka46.753067514fdd4e43",
+      "title": "「VOCE」3月号 掲載"
+    },
+    {
+      "detail": "1月23日に、KINTEXのHall 9Aで開かれます。",
+      "expiresAt": "2027-01-23T15:00:00Z",
+      "hasExactTime": false,
+      "id": "4231AE3A-B230-5D28-97AB-C3B9EAC83AD5",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "韓国ライブ「Live in Korea 2027 WINTER」"
+    },
+    {
+      "detail": "1月5日の放送に、佐野愛花さんと板倉可奈さんが出演します。",
+      "expiresAt": "2027-01-05T15:00:00Z",
+      "hasExactTime": false,
+      "id": "461E70E6-E9A8-5F31-B0EF-29BA272F4A49",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "テレビ朝日「musicるTV」"
+    },
+    {
+      "detail": "1月2日の放送に、桜庭遥花さんが出演します。",
+      "expiresAt": "2027-01-02T15:00:00Z",
+      "hasExactTime": false,
+      "id": "49D947D1-DD87-5B5D-8097-581AF80C7995",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "フジテレビ「爆笑レッドカーペット2027新春SP」"
+    },
+    {
+      "detail": "1月4日発売の雑誌に載ります。",
+      "expiresAt": "2027-01-04T15:00:00Z",
+      "hasExactTime": false,
+      "id": "4BCDADB7-FF61-5A63-94A4-D84F55C0BB09",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "櫻坂46公式サイト",
+      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
+      "subject": "music.sakurazaka46.5927571273b2",
+      "title": "「日経エンタテインメント！」掲載"
+    },
+    {
+      "detail": "1月17日に、韓国で開かれます。",
+      "expiresAt": "2027-01-17T15:00:00Z",
+      "hasExactTime": false,
+      "id": "4E20AA7B-6C36-56FE-9812-7C74DD6B94B6",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "「MEET & GREET in Korea」"
+    },
+    {
+      "additionalSubjectIDs": [
+        "music.candytune",
+        "music.cutiestreet"
+      ],
+      "detail": "1月9日に、ツインメッセ静岡で開かれます。",
+      "expiresAt": "2027-01-09T15:00:00Z",
+      "hasExactTime": false,
+      "id": "5440307A-4AC7-50A8-9304-AABE5DE42FD2",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "FRUITS ZIPPER公式サイト",
+      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
+      "subject": "music.fruitszipper",
+      "title": "「SDGs推進 TGC しずおか 2027」出演"
+    },
+    {
+      "detail": "1月2日の24時（3日の0時）から放送されます。",
+      "expiresAt": "2027-01-03T15:00:00Z",
+      "hasExactTime": false,
+      "id": "5CBBE186-7014-586C-9C98-261D0D7E028A",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "櫻坂46公式サイト",
+      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
+      "subject": "music.sakurazaka46",
+      "title": "NHK BS「MUSIC EXPO 2026 in TAIPEI ARENA」特別版"
+    },
+    {
+      "additionalSubjectIDs": [
+        "music.sakurazaka46.7a32718a3072306a"
+      ],
+      "detail": "1月22日発売の雑誌に、田村保乃さんと稲熊ひなさんが載ります。",
+      "expiresAt": "2027-01-22T15:00:00Z",
+      "hasExactTime": false,
+      "id": "5DC95668-1E5A-5FA3-BC38-A5F028F0ADF0",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "櫻坂46公式サイト",
+      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
+      "subject": "music.sakurazaka46.753067514fdd4e43",
+      "title": "「blt graph. vol.118」掲載"
+    },
+    {
+      "detail": "1月23日に、幕張メッセで開かれるライブに出演します。開演は12時です。",
+      "expiresAt": "2027-01-23T15:00:00Z",
+      "hasExactTime": false,
+      "id": "65C0FA17-9133-5891-BC1D-EE9267E1B789",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "Saucy Dog公式サイト",
+      "sourceURL": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc",
+      "subject": "music.saucyDog",
+      "title": "「Hype Like it!」出演"
+    },
+    {
+      "detail": "3月12日に、SGCホール有明で開かれるChevonとの2マンライブです。開演は19時の予定です。",
+      "expiresAt": "2027-03-12T15:00:00Z",
+      "hasExactTime": false,
+      "id": "6E34DD2B-5622-595C-B2B5-B453452BE19E",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "Saucy Dog公式サイト",
+      "sourceURL": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc",
+      "subject": "music.saucyDog",
+      "title": "「LIVE UNLOCK! 2027」出演"
+    },
+    {
+      "detail": "3月28日の13時と16時に開演します。",
+      "expiresAt": "2027-03-28T15:00:00Z",
+      "hasExactTime": false,
+      "id": "6E89513D-2EA5-5960-83F8-0662F8147BA5",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "マセキ芸能社",
+      "sourceURL": "https://www.maseki.co.jp/live/",
+      "subject": "comedy.maseki",
+      "title": "マセキ芸人コレクション in 中津川"
+    },
+    {
+      "detail": "2月23日18時に、日本ガイシホールで開演するライブに出演します。指定席は9,900円、学生は6,600円です。",
+      "expiresAt": "2027-02-23T15:00:00Z",
+      "hasExactTime": false,
+      "id": "70F01E21-7A3A-535B-A2C1-1BBFBEBBE0FC",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "Saucy Dog公式サイト",
+      "sourceURL": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc",
+      "subject": "music.saucyDog",
+      "title": "東京スカパラダイスオーケストラのツアー 名古屋公演"
+    },
+    {
+      "detail": "TOHO animationのポップアップショップです。1月31日まで開かれます。",
+      "expiresAt": "2027-01-31T15:00:00Z",
+      "hasExactTime": false,
+      "id": "77351A68-FB23-546B-B960-FEA8F3B33B48",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "アニメ『薬屋のひとりごと』公式サイト",
+      "sourceURL": "https://kusuriyanohitorigoto.jp/event/",
+      "subject": "kusuriya",
+      "title": "POP UP SHOP 博多マルイ"
+    },
+    {
+      "detail": "3月20日と21日に、幕張メッセで開かれます。どちらの日に出演するかは、後日発表されます。",
+      "expiresAt": "2027-03-21T15:00:00Z",
+      "hasExactTime": false,
+      "id": "7E7C4B0D-4BD0-5014-A679-27897BFD6E15",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "go!go!vanillas公式サイト",
+      "sourceURL": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
+      "subject": "music.goGoVanillas",
+      "title": "「ツタロックフェス2027」出演"
+    },
+    {
+      "detail": "3月16日18時30分に、Zepp Hanedaで開演します。",
+      "expiresAt": "2027-03-16T15:00:00Z",
+      "hasExactTime": false,
+      "id": "81D5C74D-000D-5548-B27F-FD0287EEE8F0",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "Saucy Dog公式サイト",
+      "sourceURL": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc",
+      "subject": "music.saucyDog",
+      "title": "GENERATIONSとの2マンライブ"
+    },
+    {
+      "detail": "3月16日の19時に開演します。",
+      "expiresAt": "2027-03-16T15:00:00Z",
+      "hasExactTime": false,
+      "id": "841EB68C-622C-5106-BCDC-F85D1FA79B5E",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "マセキ芸能社",
+      "sourceURL": "https://www.maseki.co.jp/live/",
+      "subject": "comedy.maseki.knights",
+      "title": "ナイツお笑いライブ 杉並区公演"
+    },
+    {
+      "detail": "2月25日に、GORILLA HALL OSAKAで開かれます。滝音と共演します。",
+      "expiresAt": "2027-02-25T15:00:00Z",
+      "hasExactTime": false,
+      "id": "85396A26-E525-5854-AE0F-C5076458FA9D",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "go!go!vanillas公式サイト",
+      "sourceURL": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
+      "subject": "music.goGoVanillas",
+      "title": "「ROCK or LIVE！-ロックお笑い部- Vol.11」出演"
+    },
+    {
+      "detail": "5月5日に、LINE CUBE SHIBUYAで開かれます。",
+      "expiresAt": "2027-05-05T15:00:00Z",
+      "hasExactTime": false,
+      "id": "8F510223-A1F5-5D24-9041-579B09AE17C1",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "H ZETTRIO公式サイト",
+      "sourceURL": "https://worldapart.co.jp/hzettrio/live/",
+      "subject": "music.hZettrio",
+      "title": "こどもの日スペシャルLIVE"
+    },
+    {
+      "detail": "1月23日に、横浜アリーナで開かれるラジオ番組のイベントです。",
+      "expiresAt": "2027-01-23T15:00:00Z",
+      "hasExactTime": false,
+      "id": "97948496-2A50-53C0-AE50-1866E882CB36",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "FRUITS ZIPPER公式サイト",
+      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
+      "subject": "music.fruitszipper",
+      "title": "「オールナイトニッポンX in 横浜アリーナ」"
+    },
+    {
+      "detail": "1月23日に、幕張メッセで開かれるライブに出演します。",
+      "expiresAt": "2027-01-23T15:00:00Z",
+      "hasExactTime": false,
+      "id": "A1F67C1D-0A76-565B-AA11-DAEEE375074E",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "go!go!vanillas公式サイト",
+      "sourceURL": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
+      "subject": "music.goGoVanillas",
+      "title": "「Hype Like it!」出演"
+    },
+    {
+      "additionalSubjectIDs": [
+        "music.sakurazaka46.54114e957d148449",
+        "music.sakurazaka46.4f5085e4611b685c"
+      ],
+      "detail": "1月15日発売の雑誌に、的野美青さん、向井純葉さん、佐藤愛桜さんが載ります。",
+      "expiresAt": "2027-01-15T15:00:00Z",
+      "hasExactTime": false,
+      "id": "A831DB23-1CCC-5D7B-A258-744BA7DE5EC9",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "櫻坂46公式サイト",
+      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
+      "subject": "music.sakurazaka46.768491ce7f8e9752",
+      "title": "「20±SWEET 2027 JANUARY」掲載"
+    },
+    {
+      "detail": "3月17日の19時に開演します。",
+      "expiresAt": "2027-03-17T15:00:00Z",
+      "hasExactTime": false,
+      "id": "AE03E9C2-A9B9-5DCC-BD96-0A2FEA4168B2",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "マセキ芸能社",
+      "sourceURL": "https://www.maseki.co.jp/live/",
+      "subject": "comedy.maseki.knights",
+      "title": "ナイツお笑いライブ 茅ヶ崎公演"
+    },
+    {
+      "detail": "1月3日の放送に、板倉可奈さん、川本笑瑠さん、真鍋凪咲さんが出演します。",
+      "expiresAt": "2027-01-03T15:00:00Z",
+      "hasExactTime": false,
+      "id": "B67816D7-91B3-57AE-A603-4AAF7B7B8D32",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "NHK「生放送！紅白歌合戦お正月スペシャル」"
+    },
+    {
+      "detail": "1月24日に、TEAM KAWAII LAB.の「5EVER KAWAII♡」の発売を記念して、ベルサール渋谷ガーデンで開かれます。",
+      "expiresAt": "2027-01-24T15:00:00Z",
+      "hasExactTime": false,
+      "id": "C24D75F7-FF08-5F31-8B9A-BF8708BD274E",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "MORE STAR公式サイト",
+      "sourceURL": "https://morestar.asobisystem.com/live_information/schedule/list",
+      "subject": "music.morestar",
+      "title": "1stシングル発売記念 大特典会"
+    },
+    {
+      "detail": "1月31日に、みずほPayPayドーム福岡で開かれるライブに出演します。",
+      "expiresAt": "2027-01-31T15:00:00Z",
+      "hasExactTime": false,
+      "id": "C80A0B23-63E6-5F32-9D10-8EF7FFFF114E",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "Saucy Dog公式サイト",
+      "sourceURL": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc",
+      "subject": "music.saucyDog",
+      "title": "「FUKUOKA MUSIC FES.2027」出演"
+    },
+    {
+      "additionalSubjectIDs": [
+        "music.candytune",
+        "music.sweetsteady"
+      ],
+      "detail": "1月19日に、日本武道館で開かれます。",
+      "expiresAt": "2027-01-19T15:00:00Z",
+      "hasExactTime": false,
+      "id": "CF49F86A-4D86-515E-ADE2-EA6F561E381F",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "FRUITS ZIPPER公式サイト",
+      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
+      "subject": "music.fruitszipper",
+      "title": "「災害支援基金コンサート」出演"
+    },
+    {
+      "detail": "KIM CHAEWONさん、SAKURAさん、KAZUHAさんが出演します。放送は1月2日の24時10分（3日の0時10分）からです。",
+      "expiresAt": "2027-01-03T15:00:00Z",
+      "hasExactTime": false,
+      "id": "D222DB05-47CE-5501-9269-56A48E7FA3F3",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "LE SSERAFIM公式サイト",
+      "sourceURL": "https://www.le-sserafim.jp/news/395c8795c1a6",
+      "subject": "music.lesserafim",
+      "title": "日本テレビ『ダテニム』出演"
+    },
+    {
+      "detail": "3月6日の14時と18時に開演します。",
+      "expiresAt": "2027-03-06T15:00:00Z",
+      "hasExactTime": false,
+      "id": "DDEF15BF-5D95-5442-83B7-4509784D9C86",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "マセキ芸能社",
+      "sourceURL": "https://www.maseki.co.jp/live/",
+      "subject": "comedy.maseki",
+      "title": "マセキ芸人コレクション in 伊勢崎"
+    },
+    {
+      "detail": "4月24日と25日に、宮城の国営みちのく杜の湖畔公園で開かれます。どちらの日に出演するかは、後日発表されます。",
+      "expiresAt": "2027-04-25T15:00:00Z",
+      "hasExactTime": false,
+      "id": "DFF96818-1418-58F1-B586-E9A5D564EC5B",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "go!go!vanillas公式サイト",
+      "sourceURL": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
+      "subject": "music.goGoVanillas",
+      "title": "「ARABAKI ROCK FEST.27」出演"
+    },
+    {
+      "detail": "1月4日の放送に、増田彩乃さんが出演します。",
+      "expiresAt": "2027-01-04T15:00:00Z",
+      "hasExactTime": false,
+      "id": "ED78B1EA-D3FC-5A5E-8E33-89EC41CCE45A",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "TBS「ラヴィット！」"
+    },
+    {
+      "detail": "1月16日に、TEAM KAWAII LAB.の「5EVER KAWAII♡」の発売を記念して、屋外イベント広場で開かれます。",
+      "expiresAt": "2027-01-16T15:00:00Z",
+      "hasExactTime": false,
+      "id": "F44F9E12-1AD0-5506-9813-529079155AF9",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "MORE STAR公式サイト",
+      "sourceURL": "https://morestar.asobisystem.com/live_information/schedule/list",
+      "subject": "music.morestar",
+      "title": "1stシングル発売記念イベント アリオ橋本"
+    },
+    {
+      "detail": "1月11日に、東京都内で開かれます。会場の名前は公開されていません。",
+      "expiresAt": "2027-01-11T15:00:00Z",
+      "hasExactTime": false,
+      "id": "FA324F97-8001-59AE-9987-4A8267BD6E17",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "「大特典会 in 東京」"
+    },
+    {
+      "detail": "3月27日の大分から、福岡、長崎、佐賀、熊本、宮崎、鹿児島をまわり、4月18日に沖縄で公演します。",
+      "expiresAt": "2027-04-18T15:00:00Z",
+      "hasExactTime": false,
+      "id": "FCC9C13E-A7F7-5C7D-AAA6-74070216B9B9",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "go!go!vanillas公式サイト",
+      "sourceURL": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
+      "subject": "music.goGoVanillas",
+      "title": "九州全県ツアー「BACK HOME TOUR 2027」"
+    },
+    {
+      "detail": "1月5日に放送されます。",
+      "expiresAt": "2027-01-05T15:00:00Z",
+      "hasExactTime": false,
+      "id": "FFC7367E-F88F-5B22-9A4A-A4E4E0A76686",
+      "kind": "event",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "publisher": "CUTIE STREET公式サイト",
+      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "subject": "music.cutiestreet",
+      "title": "NHK「おはよう北海道」"
+    },
+    {
+      "detail": "未年にちなんだ、2027年の1年間続く企画です。2月には「holo Indie 羊祭！」が予定されています。ボイスとPC用の動く壁紙も販売されます。",
+      "expiresAt": "2027-12-31T15:00:00Z",
+      "hasExactTime": false,
+      "id": "1CE71E66-FC4E-586E-A903-5AB8168DEEC4",
+      "kind": "event",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "publisher": "ホロライブ公式サイト",
+      "sourceURL": "https://hololive.hololivepro.com/news/20270101-01-431/",
+      "subject": "hololive.tsunomaki-watame",
+      "title": "年間企画「超ドドド級羊祭」"
+    },
+    {
+      "detail": "9月18日の市川から11月14日のGMOアリーナさいたままで、全国11都市で16公演を行います。",
+      "expiresAt": "2027-11-14T15:00:00Z",
+      "hasExactTime": false,
+      "id": "5BA620D9-E4A3-55AF-B00D-E8ED2A00730F",
+      "kind": "event",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "publisher": "マカロニえんぴつ公式サイト",
+      "sourceURL": "https://macaroniempitsu.com/news/21875.html",
+      "subject": "music.macaroniEmpitsu",
+      "title": "ホール＆アリーナツアー「マカロックツアーvol.24」"
+    },
+    {
+      "detail": "1月8日の12時から18時の番組で、FM802料理部の企画を終えたあとのインタビューが流れます。",
+      "expiresAt": "2027-01-08T15:00:00Z",
+      "hasExactTime": false,
+      "id": "B72787B1-0E5E-57B0-96B9-A1D98BB8B6DC",
+      "kind": "event",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "publisher": "ASIAN KUNG-FU GENERATION公式サイト",
+      "sourceURL": "https://www.sonymusic.co.jp/artist/ASIANKUNG-FU/info/589852",
+      "subject": "music.kiyoshiIjichi",
+      "title": "FM802「FRIDAY Cruisin’ Map!!」インタビュー放送"
+    },
+    {
+      "date": "2027-01-12T14:59:00Z",
+      "detail": "9月から11月のホール＆アリーナツアーの先行受付です。公式ファンサイト「OKKAKE」の会員が対象で、新しく入会した人も申し込めます。",
+      "expiresAt": "2027-01-12T14:59:00Z",
+      "hasExactTime": true,
+      "id": "D68D79B0-FE66-58CC-A0D8-B97E51CDF93B",
+      "kind": "lottery",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "publisher": "マカロニえんぴつ公式サイト",
+      "sourceURL": "https://macaroniempitsu.com/news/21875.html",
+      "subject": "music.macaroniEmpitsu",
+      "title": "「マカロックツアーvol.24」OKKAKE最速先行"
+    },
+    {
+      "detail": "SAKURAさんが手がける編み物シリーズの新作です。1月4日11時に公式ショップで予約が始まり、なくなると終了します。発送は2月下旬以降の予定です。",
+      "expiresAt": "2027-01-04T15:00:00Z",
+      "hasExactTime": false,
+      "id": "319B83ED-92D2-5F09-9CAC-569596B3DFD7",
+      "kind": "event",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "publisher": "LE SSERAFIM公式サイト",
+      "sourceURL": "https://www.le-sserafim.jp/news/b9db1f8d8314",
+      "subject": "music.lesserafim",
+      "title": "「KKUROCHET」Season 3 予約販売開始"
+    },
+    {
+      "detail": "1月15日に1公演、16日に3公演を新宿バティオスで行います。劇場チケットは6日21時、配信チケットは12日21時に発売されます。",
+      "expiresAt": "2027-01-16T15:00:00Z",
+      "hasExactTime": false,
+      "id": "E6005F4D-C9A2-56BE-8E27-B8CA2D0AE020",
+      "kind": "event",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "publisher": "プロダクション人力舎",
+      "sourceURL": "https://www.p-jinriki.com/news/2026/007143.php",
+      "subject": "comedy.jinrikisha",
+      "title": "若手お笑いライブ「どっきん！」1月公演"
+    },
+    {
+      "detail": "ナナミ役で出演します。東京公演は7月3日から19日までシアターH、大阪公演は24日と25日にSkyシアターMBSで行われます。",
+      "expiresAt": "2027-07-25T15:00:00Z",
+      "hasExactTime": false,
+      "id": "31B573E4-DCAD-51B4-8844-EB62BF455C90",
+      "kind": "event",
+      "publishedAt": "2026-12-29T15:00:00Z",
+      "publisher": "乃木坂46公式サイト",
+      "sourceURL": "https://www.nogizaka46.com/s/n46/news/detail/102538",
+      "subject": "music.nogizaka46.4f0a85e474063005674f",
+      "title": "舞台「幻想水滸伝-デュナン統一戦争篇-」出演"
+    },
+    {
+      "date": "2027-01-04T14:59:00Z",
+      "detail": "1月1日から4日までにお正月限定テンプレートでレターを送り、応募フォームに登録すると、宛名とサイン入りのポストカードが抽選で当たります。",
+      "expiresAt": "2027-01-04T14:59:00Z",
+      "hasExactTime": true,
+      "id": "73495AEB-20AA-5E97-8EAB-C599D363163C",
+      "kind": "lottery",
+      "publishedAt": "2026-12-29T15:00:00Z",
+      "publisher": "日向坂46公式サイト",
+      "sourceURL": "https://www.hinatazaka46.com/s/official/news/detail/O100332",
+      "subject": "music.hinatazaka46",
+      "title": "日向坂46メッセージ お正月キャンペーン"
+    },
+    {
+      "detail": "4月10日の13時30分と18時に、北沢タウンホールで開演します。一般発売は1月5日21時から先着順です。",
+      "expiresAt": "2027-04-10T15:00:00Z",
+      "hasExactTime": false,
+      "id": "7DEE9C0C-68BE-5BD2-B00B-4A456E0105FF",
+      "kind": "event",
+      "publishedAt": "2026-12-29T15:00:00Z",
+      "publisher": "プロダクション人力舎",
+      "sourceURL": "https://www.p-jinriki.com/news/2026/007122.php",
+      "subject": "comedy.jinrikisha",
+      "title": "スパイシーガーリック単独公演「Lucky!!!」"
+    },
+    {
+      "date": "2027-01-06T14:59:00Z",
+      "detail": "「MY-J SPECIAL KIT 2026」の未公開カットを使ったグッズです。ファンクラブ会員だけが買えます。発送は3月上旬からの予定です。",
+      "expiresAt": "2027-01-06T14:59:00Z",
+      "hasExactTime": true,
+      "id": "84ADDC36-FAB8-577C-BB4F-EA8DB8C9920A",
+      "kind": "merchandise",
+      "publishedAt": "2026-12-29T15:00:00Z",
+      "publisher": "aespa JAPAN公式サイト",
+      "sourceURL": "https://aespa-official.jp/news/myj-specialkit2026/",
+      "subject": "music.aespa",
+      "title": "「MY-J」会員限定フォトカードセットほか 受注販売"
+    },
+    {
       "detail": "3月25日と26日に、東京で開かれるライブに出演します。",
       "expiresAt": "2027-03-26T15:00:00Z",
       "hasExactTime": false,
@@ -25,6 +762,30 @@
       "title": "たぴにゃんこ Vol.4 発売"
     },
     {
+      "detail": "「WE RED DAY」の抽選会で、ユニフォームやサイン色紙などが50人に当たります。無料会員も会場で参加できます。試合は15時5分に始まります。",
+      "expiresAt": "2027-01-03T15:00:00Z",
+      "hasExactTime": false,
+      "id": "3DD6638D-E263-58F4-B1E4-15FACD268E21",
+      "kind": "event",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "publisher": "アルバルク東京公式サイト",
+      "sourceURL": "https://www.alvark-tokyo.jp/news/detail/id=24808",
+      "subject": "sports.alvarkTokyo",
+      "title": "1月3日 群馬戦 ファンクラブ会員限定の抽選会"
+    },
+    {
+      "detail": "1月5日14時に、ファンクラブ「FEARNOT」の会員制度とキットが新しくなります。今のキットは、同時に販売を終える予定です。",
+      "expiresAt": "2027-01-05T15:00:00Z",
+      "hasExactTime": false,
+      "id": "810A1460-A48C-5126-BF1E-94BF8442E8ED",
+      "kind": "event",
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "publisher": "LE SSERAFIM公式サイト",
+      "sourceURL": "https://www.le-sserafim.jp/news/019d19062a43",
+      "subject": "music.lesserafim",
+      "title": "公式メンバーシップとキットのリニューアル"
+    },
+    {
       "detail": "4月2日に、愛知で開かれる対バンツアーに出演します。",
       "expiresAt": "2027-04-02T15:00:00Z",
       "hasExactTime": false,
@@ -35,18 +796,6 @@
       "sourceURL": "https://frederic-official.com/news/3?range=future_event_end_time&sort=asc",
       "subject": "music.frederic",
       "title": "女王蜂主催「蜜蜂ナイト6」出演"
-    },
-    {
-      "detail": "1月1日の正午から8日11時59分まで、もう一度配信されます。Leminoプレミアムか櫻坂46パックの加入者が見られます。",
-      "expiresAt": "2027-01-08T15:00:00Z",
-      "hasExactTime": false,
-      "id": "8D3D0CA0-FD10-575F-9DEC-D03D6DFCA1ED",
-      "kind": "event",
-      "publishedAt": "2026-12-28T15:00:00Z",
-      "publisher": "櫻坂46公式サイト",
-      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
-      "subject": "music.sakurazaka46",
-      "title": "Lemino「5th TOUR 2025 “Addiction” 広島公演」再配信"
     },
     {
       "detail": "2月21日に、徳島で開かれるライブに出演します。",
@@ -85,16 +834,17 @@
       "title": "「MY FLAGMENT」出演"
     },
     {
-      "detail": "12月31日に、NHKで放送されます。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "FC65FEEA-28E6-5DF8-8917-7240C738566B",
-      "kind": "event",
+      "date": "2027-02-28T14:59:00Z",
+      "detail": "Ayaseさんの地元、山口県の窯元と作ったタンブラーの期間限定販売です。価格は12,000円（税抜）で、発送は6月中下旬以降の予定です。",
+      "expiresAt": "2027-02-28T14:59:00Z",
+      "hasExactTime": true,
+      "id": "E4E072CC-1B4F-5616-B1B6-AE9F1EAA2429",
+      "kind": "merchandise",
       "publishedAt": "2026-12-28T15:00:00Z",
-      "publisher": "CUTIE STREET公式サイト",
-      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
-      "subject": "music.cutiestreet",
-      "title": "NHK「まもなく紅白！今年もすごいぞスペシャル 2026」出演"
+      "publisher": "YOASOBI公式サイト",
+      "sourceURL": "https://www.yoasobi-music.jp/news/589823",
+      "subject": "music.yoasobi",
+      "title": "「YOASOBI meets CRAFTS」大屋窯コラボタンブラー"
     },
     {
       "additionalSubjectIDs": [
@@ -115,18 +865,6 @@
       "sourceURL": "https://shop.hololivepro.com/products/holo-jong_newyearmerch",
       "subject": "hololive",
       "title": "ホロライブ麻雀 -ホロじゃん- お正月グッズ"
-    },
-    {
-      "detail": "12月29日のライブに出演します。",
-      "expiresAt": "2026-12-29T15:00:00Z",
-      "hasExactTime": false,
-      "id": "0304CEDA-34FD-519F-8DED-19B469E08AFF",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "CANDY TUNE公式サイト",
-      "sourceURL": "https://candytune.asobisystem.com/live_information/schedule/list",
-      "subject": "music.candytune",
-      "title": "「GRAND FINALE NIGHT」出演"
     },
     {
       "date": "2027-01-11T14:59:00Z",
@@ -179,18 +917,6 @@
       "title": "ツアー「LACE UP」グッズ会場先行販売"
     },
     {
-      "detail": "12月31日の23時45分から、TBS系で放送されます。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": false,
-      "id": "0B4FDBCF-64AD-56D4-9870-734052E45767",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "Mrs. GREEN APPLE公式サイト",
-      "sourceURL": "https://mrsgreenapple.com/schedule/list/",
-      "subject": "music.mrsGreenApple",
-      "title": "「CDTVライブ！ライブ！年越しカウントダウンFes.」出演"
-    },
-    {
       "date": "2027-01-19T14:59:00Z",
       "detail": "2月25日と26日の公演の抽選受付です。「JINRIKI STATION」の会員が対象で、1月13日19時に始まります。",
       "expiresAt": "2027-01-19T14:59:00Z",
@@ -216,59 +942,6 @@
       "title": "「UMIMOYASU 2026-2027」東京公演"
     },
     {
-      "detail": "12月30日に、TBSで放送されます。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": false,
-      "id": "219B8754-6D32-5B3B-A3EC-E639DF3449E5",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "FRUITS ZIPPER公式サイト",
-      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
-      "subject": "music.fruitszipper",
-      "title": "「第68回 輝く！日本レコード大賞」出演"
-    },
-    {
-      "detail": "12月31日に、NHKで放送されます。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "26818C3B-60F4-539F-A7FE-A97DDE18B1D6",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "CUTIE STREET公式サイト",
-      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
-      "subject": "music.cutiestreet",
-      "title": "「第77回NHK紅白歌合戦」出演"
-    },
-    {
-      "detail": "12月31日に有明アリーナの外に3つのブースが出ます。日テレポシュレのトリュフ＆レパンや切り餅、ヨシミマートのグッズなどを販売します。あーりんカルパスのブースでは、新商品の試供品も配られます。数量には限りがあります。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "29608689-7D3B-59D9-ABAC-F3998AD43DD8",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "ももいろクローバーZ公式サイト",
-      "sourceURL": "https://www.momoclo.net/archives/news/261028_04",
-      "subject": "music.momoclo",
-      "title": "「第10回ももいろ歌合戦」会場の出店ブース"
-    },
-    {
-      "additionalSubjectIDs": [
-        "music.sakurazaka46.5c0f5cf651ea7d17",
-        "music.sakurazaka46.8c3753e3611b5b63",
-        "music.sakurazaka46.4e2d5d8b512a6708"
-      ],
-      "detail": "12月31日の深夜25時56分（1月1日1時56分）から放送されます。大沼晶保さん、小島凪紗さん、谷口愛季さん、中嶋優月さんたちがレギュラー出演しています。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": false,
-      "id": "2B277AE3-237A-5D78-9C96-0FB7C7238A2C",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "櫻坂46公式サイト",
-      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
-      "subject": "music.sakurazaka46.59276cbc66764fdd",
-      "title": "テレビ朝日「サクラミーツ」放送"
-    },
-    {
       "detail": "2月7日に東京国立博物館の平成館で開かれます。一部は12時、二部は15時に開演します。観覧は6,600円（税込）で、常設展の入場チケットも別に必要です。",
       "expiresAt": "2027-02-07T15:00:00Z",
       "hasExactTime": false,
@@ -281,18 +954,6 @@
       "title": "儒烏風亭らでん 1stトークショー"
     },
     {
-      "detail": "江島啓一さんとエンジニアの浦本雅史さんによる「KURANGE」が、12月31日の「NEW YEAR FESTIVAL 2027」に出演します。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "30F6369B-3E02-5EDA-8E2C-AC7FA24E413B",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "サカナクション公式サイト",
-      "sourceURL": "https://sakanaction.jp/ticket/?lang=ja",
-      "subject": "music.sakanaction",
-      "title": "「KURANGE」年越しイベント出演"
-    },
-    {
       "detail": "3月23日の奈良からライブハウス編が始まります。",
       "expiresAt": "2027-04-23T15:00:00Z",
       "hasExactTime": false,
@@ -303,31 +964,6 @@
       "sourceURL": "https://saucydog.jp/feature/tadorutour2027",
       "subject": "music.saucyDog",
       "title": "47都道府県ツアー「たどる」"
-    },
-    {
-      "date": "2026-12-30T14:59:00Z",
-      "detail": "2月20日から3月17日までの公演分です。会員限定のチケット先行で、対象の公演のチケットを買った国内会員だけが購入できます。",
-      "expiresAt": "2026-12-30T14:59:00Z",
-      "hasExactTime": true,
-      "id": "349190FF-1F74-593E-866C-3A6A07120127",
-      "kind": "merchandise",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "Mrs. GREEN APPLE公式サイト",
-      "sourceURL": "https://mrsgreenapple.com/news/detail/23617",
-      "subject": "music.mrsGreenApple",
-      "title": "「Harmony2」グッズ オンライン先行販売"
-    },
-    {
-      "detail": "12月31日の深夜から年越しで、TBSで放送されます。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": false,
-      "id": "35258E07-9513-56D7-9125-D3961EB9EA4E",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "FRUITS ZIPPER公式サイト",
-      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
-      "subject": "music.fruitszipper",
-      "title": "「CDTVライブ！ライブ！年越しカウントダウンFes.」出演"
     },
     {
       "date": "2027-01-20T14:59:00Z",
@@ -353,18 +989,6 @@
       "sourceURL": "https://sakurazaka46.com/s/s46/diary/live_page/list",
       "subject": "music.sakurazaka46",
       "title": "アリーナツアー2027（仮）"
-    },
-    {
-      "detail": "12月31日に有明アリーナで開かれます。11時30分開場、13時開演の予定です。ABEMAでも放送されます。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "3A9C1F46-898F-5C26-9D51-CE1862B17FE2",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "ももいろクローバーZ公式サイト",
-      "sourceURL": "https://www.momoclo.net/archives/news/261228_02",
-      "subject": "music.momoclo",
-      "title": "「第10回 ももいろ歌合戦」"
     },
     {
       "detail": "1月8日と9日が名古屋、15日と16日が大阪、29日と30日が東京のZepp Hanedaです。どの公演もチケットは売り切れています。",
@@ -416,19 +1040,6 @@
       "title": "「スターダスト☆ウキウキパーティー in 女川」"
     },
     {
-      "date": "2026-12-31T14:45:00Z",
-      "detail": "12月31日の23時45分から、TBSで放送されます。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": true,
-      "id": "47CB9276-DC59-54F2-954A-A10171C0E100",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "三浦大知公式サイト",
-      "sourceURL": "https://avex.jp/daichi/schedule/",
-      "subject": "music.daichiMiura",
-      "title": "「CDTVライブ！ライブ！年越しカウントダウンFes.」出演"
-    },
-    {
       "detail": "1月13日と14日の19時に、日本ガイシホールで開演します。",
       "expiresAt": "2027-01-14T15:00:00Z",
       "hasExactTime": false,
@@ -451,31 +1062,6 @@
       "sourceURL": "https://www.maseki.co.jp/live/",
       "subject": "comedy.maseki",
       "title": "マセキ芸人コレクション in 南足柄"
-    },
-    {
-      "date": "2027-01-01T03:00:00Z",
-      "detail": "1月1日12時に公式ストアで発売されます。過去のグッズが入った1万円の箱で、「CLUB Creepy Nuts」会員だけが購入できます。予定数に達すると終わります。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": true,
-      "id": "56FD1EED-54F2-5769-AFF8-191C3A2533E1",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "Creepy Nuts公式サイト",
-      "sourceURL": "https://www.sonymusic.co.jp/artist/creepynuts/info/589789",
-      "subject": "music.creepyNuts",
-      "title": "会員限定「HAPPY BOX 2027」発売"
-    },
-    {
-      "detail": "12月29日の深夜24時10分（30日0時10分）から放送されます。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": false,
-      "id": "57A3F013-87C8-528B-9DF9-82F920018890",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "櫻坂46公式サイト",
-      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
-      "subject": "music.sakurazaka46.5c0f5cf651ea7d17",
-      "title": "フジテレビ「世界で一番怖い答え」出演"
     },
     {
       "detail": "1月9日と16日に放送される『Google Pixel presents ANOTHER SKY』に出演します。",
@@ -516,18 +1102,6 @@
       "sourceURL": "https://heroaca.com/news/29013",
       "subject": "heroAcademia",
       "title": "沖縄アニメーションフェスティバル2027"
-    },
-    {
-      "detail": "12月30日に、TBSで放送されます。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": false,
-      "id": "5B2A27DE-4AFA-5748-A571-68966653981F",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "SWEET STEADY公式サイト",
-      "sourceURL": "https://sweetsteady.asobisystem.com/live_information/schedule/list",
-      "subject": "music.sweetsteady",
-      "title": "「第68回 輝く！日本レコード大賞」出演"
     },
     {
       "detail": "1月8日から10日まで、台北の松山文創園区で開かれます。来場予約は12月30日12時（台湾時間）に始まります。",
@@ -616,19 +1190,6 @@
       "title": "ナイツお笑いライブ 南大沢公演"
     },
     {
-      "date": "2026-12-30T04:00:00Z",
-      "detail": "12月30日の13時から14時まで放送されます。メンバー4人がそろって出演します。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": true,
-      "id": "7ACE1BBA-5BB9-5E33-B572-06F8BCCB0EB5",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "ももいろクローバーZ公式サイト",
-      "sourceURL": "https://www.momoclo.net/archives/news/261228_04",
-      "subject": "music.momoclo",
-      "title": "ニッポン放送「ももいろ歌合戦 直前スペシャル」"
-    },
-    {
       "detail": "雑誌の表紙を集めた巨大広告です。1月3日まで、渋谷駅の道玄坂ハッピーボードと、うめだエンタメウォールアベニューに掲出されます。",
       "expiresAt": "2027-01-03T15:00:00Z",
       "hasExactTime": false,
@@ -677,43 +1238,6 @@
       "title": "ホール＆アリーナツアー"
     },
     {
-      "detail": "12月30日に、TBSで放送されます。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": false,
-      "id": "805DF505-117C-5792-886D-7C447AC9DCCD",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "CUTIE STREET公式サイト",
-      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
-      "subject": "music.cutiestreet",
-      "title": "「第68回 輝く！日本レコード大賞」出演"
-    },
-    {
-      "detail": "12月30日に、幕張メッセのフェスに出演します。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": false,
-      "id": "80C7FEF1-9CBE-5396-9D40-42241260B039",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "go!go!vanillas公式サイト",
-      "sourceURL": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
-      "subject": "music.goGoVanillas",
-      "title": "「COUNTDOWN JAPAN 26/27」出演"
-    },
-    {
-      "date": "2026-12-30T08:30:00Z",
-      "detail": "12月30日の17時30分から、TBSで放送されます。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": true,
-      "id": "89C5B23A-F6F5-574F-9B7E-8C5DDED692AA",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "櫻坂46公式サイト",
-      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
-      "subject": "music.sakurazaka46",
-      "title": "「第68回 輝く！日本レコード大賞」出演"
-    },
-    {
       "additionalSubjectIDs": [
         "heroAcademia.cd6f8fb35c8",
         "heroAcademia.cac2178f118",
@@ -731,19 +1255,6 @@
       "title": "よみうりランド コラボ"
     },
     {
-      "date": "2026-12-31T08:00:00Z",
-      "detail": "12月31日の有明アリーナ公演のA席です。イープラスで先着順に販売します。会場での販売はありません。当日は、紙のチケットと写真付きの身分証明書が必要です。",
-      "expiresAt": "2026-12-31T08:00:00Z",
-      "hasExactTime": true,
-      "id": "8E13843E-D1F2-52AF-940D-076F60FAF5BC",
-      "kind": "merchandise",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "ももいろクローバーZ公式サイト",
-      "sourceURL": "https://www.momoclo.net/archives/news/261228_02",
-      "subject": "music.momoclo",
-      "title": "「第10回 ももいろ歌合戦」当日券"
-    },
-    {
       "detail": "2月25日と26日の18時30分から、歌舞伎町劇場で開かれます。出演者は後日発表されます。普通チケットは4,000円（税込）です。",
       "expiresAt": "2027-02-26T15:00:00Z",
       "hasExactTime": false,
@@ -754,18 +1265,6 @@
       "sourceURL": "https://www.p-jinriki.com/news/2026/007140.php",
       "subject": "comedy.jinrikisha",
       "title": "マーダーミステリー公演「スクールJCA殺人事件」"
-    },
-    {
-      "detail": "12月30日の放送に、鎮西寿々歌さんが出演します。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": false,
-      "id": "95F72C3A-8C0D-5A00-B87C-D2B843A4604C",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "FRUITS ZIPPER公式サイト",
-      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
-      "subject": "music.fruitszipper.suzuka",
-      "title": "テレビ東京「たべるししゃべるし」シーズン2"
     },
     {
       "detail": "1月31日に福岡で開かれるフェスに出演します。",
@@ -804,33 +1303,6 @@
       "title": "イオンモール『POPS』販売 年始拡大版"
     },
     {
-      "detail": "12月30日の17時30分から、TBS系で放送されます。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": false,
-      "id": "98550183-9F0C-5691-900E-1856892CB532",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "Mrs. GREEN APPLE公式サイト",
-      "sourceURL": "https://mrsgreenapple.com/schedule/list/",
-      "subject": "music.mrsGreenApple",
-      "title": "「第68回 輝く！日本レコード大賞」出演"
-    },
-    {
-      "additionalSubjectIDs": [
-        "comedy.titan.bakushomondai"
-      ],
-      "detail": "12月28日の深夜24時25分から25時55分まで放送されます。爆笑問題がMCを務め、ウエストランドもネタを披露します。",
-      "expiresAt": "2026-12-29T15:00:00Z",
-      "hasExactTime": false,
-      "id": "98BC168D-1950-50E3-90E2-EA556486444B",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "タイタン公式",
-      "sourceURL": "https://www.titan-net.co.jp/i20261228/",
-      "subject": "comedy.titan.westland",
-      "title": "「爆笑問題の検索ちゃんプラス」放送"
-    },
-    {
       "detail": "1月28日の19時に開演します。",
       "expiresAt": "2027-01-28T15:00:00Z",
       "hasExactTime": false,
@@ -856,18 +1328,6 @@
       "title": "「LiVE is Smile Always～LOUD～」ファミリーマート先行"
     },
     {
-      "detail": "3月14日まで開かれます。",
-      "expiresAt": "2027-03-14T15:00:00Z",
-      "hasExactTime": false,
-      "id": "A67D5BDB-D752-5D0F-914E-140BF295B495",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "アニメ「薬屋のひとりごと」公式サイト",
-      "sourceURL": "https://kusuriyanohitorigoto.jp/event/",
-      "subject": "kusuriya",
-      "title": "劇場版 ラウンドワンコラボ"
-    },
-    {
       "detail": "1月24日に、LIQUIDROOMで開かれます。",
       "expiresAt": "2027-01-24T15:00:00Z",
       "hasExactTime": false,
@@ -878,30 +1338,6 @@
       "sourceURL": "https://worldapart.co.jp/hzettrio/live/",
       "subject": "music.hZettrio",
       "title": "ライブ 東京公演"
-    },
-    {
-      "detail": "12月29日から31日まで、東京ビッグサイトの企業ブース南3に初めて出展します。ノベルティの配布と新しいグッズの見本の展示があります。ブースでのグッズ販売はありません。入場にはコミックマーケットのチケットなどが必要です。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "A945DCFC-63A4-527D-8A6B-ECB294CD8118",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "ホロライブ公式サイト",
-      "sourceURL": "https://hololive.hololivepro.com/news/20261228-02-90/",
-      "subject": "hololive",
-      "title": "コミックマーケット109「ホロじゃん」ブース"
-    },
-    {
-      "detail": "12月31日の19時20分から、NHKで放送されます。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "AA80CB9F-88C2-57B1-A631-FD37FC57AEEE",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "Mrs. GREEN APPLE公式サイト",
-      "sourceURL": "https://mrsgreenapple.com/schedule/list/",
-      "subject": "music.mrsGreenApple",
-      "title": "「第77回NHK紅白歌合戦」出演"
     },
     {
       "detail": "特別試合が、2月14日に国立競技場、2月28日にパナソニックスタジアム吹田で開かれます。コラボグッズも販売されます。",
@@ -929,30 +1365,6 @@
       "title": "儒烏風亭らでん トークショー 2次先行"
     },
     {
-      "detail": "1月11日まで開かれます。",
-      "expiresAt": "2027-01-11T15:00:00Z",
-      "hasExactTime": false,
-      "id": "AE4CB948-FA78-5C9B-887F-BD3DF22D1D92",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "アニメ「薬屋のひとりごと」公式サイト",
-      "sourceURL": "https://kusuriyanohitorigoto.jp/event/",
-      "subject": "kusuriya",
-      "title": "POP UP STORE ～宴～ 栄ロフト"
-    },
-    {
-      "detail": "12月30日に、幕張メッセのフェスに出演します。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": false,
-      "id": "B6B524C2-66E9-5A63-8BD7-E001C747761A",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "Saucy Dog公式サイト",
-      "sourceURL": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc",
-      "subject": "music.saucyDog",
-      "title": "「COUNTDOWN JAPAN 26/27」出演"
-    },
-    {
       "detail": "1月20日に受付が始まります。キービジュアルには、常闇や芦戸、葉隠など9人が加わりました。",
       "expiresAt": "2027-01-20T15:00:00Z",
       "hasExactTime": false,
@@ -965,18 +1377,6 @@
       "title": "「ヒロアカウルトラエキスポ」チケット2次先行"
     },
     {
-      "detail": "12月31日に、NHKで放送されます。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "BA0B4E8F-0D90-58C1-8A84-B1903DC94BC9",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "FRUITS ZIPPER公式サイト",
-      "sourceURL": "https://fruitszipper.asobisystem.com/live_information/schedule/list",
-      "subject": "music.fruitszipper",
-      "title": "「第77回NHK紅白歌合戦」出演"
-    },
-    {
       "detail": "江東区、港区、品川区に勤める人が会場で名刺を見せると、ドリンクのクーポンを3枚もらえます。当日の観戦チケットが必要です。試合は19時5分に始まります。",
       "expiresAt": "2027-01-27T15:00:00Z",
       "hasExactTime": false,
@@ -987,42 +1387,6 @@
       "sourceURL": "https://www.alvark-tokyo.jp/news/detail/id=24888",
       "subject": "sports.alvarkTokyo",
       "title": "1月27日 富山戦「近隣企業応援企画」"
-    },
-    {
-      "detail": "1月12日まで開かれます。",
-      "expiresAt": "2027-01-12T15:00:00Z",
-      "hasExactTime": false,
-      "id": "C0C9DDB4-B616-55A2-A9A0-D79D19B3859A",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "アニメ「薬屋のひとりごと」公式サイト",
-      "sourceURL": "https://kusuriyanohitorigoto.jp/event/",
-      "subject": "kusuriya",
-      "title": "POP UP STORE ～宴～ 渋谷ロフト"
-    },
-    {
-      "detail": "12月31日の深夜から年越しで、TBSで放送されます。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": false,
-      "id": "C45FB4C7-C3CC-5F80-B0E8-BCA42598191C",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "MORE STAR公式サイト",
-      "sourceURL": "https://morestar.asobisystem.com/live_information/schedule/list",
-      "subject": "music.morestar",
-      "title": "「CDTVライブ！ライブ！年越しカウントダウンFes.」出演"
-    },
-    {
-      "detail": "12月31日の深夜から年越しで、TBSで放送されます。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": false,
-      "id": "CD14A561-E41C-5419-A5AA-EF4B86A6956F",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "CANDY TUNE公式サイト",
-      "sourceURL": "https://candytune.asobisystem.com/live_information/schedule/list",
-      "subject": "music.candytune",
-      "title": "「CDTVライブ！ライブ！年越しカウントダウンFes.」出演"
     },
     {
       "detail": "2027年10月に放送が始まります。",
@@ -1086,19 +1450,6 @@
       "title": "「田村保乃 卒業コンサート」イオンカード会員先行"
     },
     {
-      "date": "2026-12-30T20:20:00Z",
-      "detail": "12月31日の朝5時20分から放送されます。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": true,
-      "id": "E158A949-40BC-587F-9984-AE43D7BB1441",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "櫻坂46公式サイト",
-      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
-      "subject": "music.sakurazaka46.677e753091cc5948",
-      "title": "TBS「THE TIME,」出演"
-    },
-    {
       "detail": "2月6日の16時に開演します。",
       "expiresAt": "2027-02-06T15:00:00Z",
       "hasExactTime": false,
@@ -1109,22 +1460,6 @@
       "sourceURL": "https://www.maseki.co.jp/live/",
       "subject": "comedy.maseki",
       "title": "マセキ芸人コレクション in 新座"
-    },
-    {
-      "additionalSubjectIDs": [
-        "music.sakurazaka46.5c0f753050099e975948",
-        "music.sakurazaka46.7a32718a3072306a"
-      ],
-      "detail": "12月28日発売の雑誌に、幸阪茉里乃さん、小田倉麗奈さん、稲熊ひなさんが載ります。",
-      "expiresAt": "2027-01-11T15:00:00Z",
-      "hasExactTime": false,
-      "id": "EA44EADA-FBA0-5045-9CD7-A1D4F02185BA",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "櫻坂46公式サイト",
-      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
-      "subject": "music.sakurazaka46.5e78962a830991cc4e43",
-      "title": "「Top Yell NEO 2026～2027」掲載"
     },
     {
       "detail": "1月23日のフェスに出演します。",
@@ -1174,31 +1509,6 @@
       "sourceURL": "https://befirst.tokyo/tour/dometour2027/",
       "subject": "music.befirst",
       "title": "ドームツアー愛知公演 B-Town〈Resident〉会員先行"
-    },
-    {
-      "date": "2026-12-31T14:45:00Z",
-      "detail": "12月31日の23時45分から、TBS系で放送されます。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": true,
-      "id": "EEB412D1-2416-5121-AB90-B3D028D5F06E",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "櫻坂46公式サイト",
-      "sourceURL": "https://sakurazaka46.com/s/s46/media/list",
-      "subject": "music.sakurazaka46",
-      "title": "「CDTVライブ！ライブ！年越しカウントダウンFes.」出演"
-    },
-    {
-      "detail": "12月31日の深夜から年越しで、TBSで放送されます。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": false,
-      "id": "F0239148-BA93-50FB-9FC9-0290365D99B5",
-      "kind": "event",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "publisher": "CUTIE STREET公式サイト",
-      "sourceURL": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
-      "subject": "music.cutiestreet",
-      "title": "「CDTVライブ！ライブ！年越しカウントダウンFes.」出演"
     },
     {
       "detail": "清塚信也さんとの新曲「Abandon Oblivion」が、3月4日に発売されるゲームの主題歌になります。",
@@ -1505,7 +1815,7 @@
         "comedy.jinrikisha.shinkujessica",
         "comedy.jinrikisha.themommy"
       ],
-      "detail": "1月21日の19時に、歌舞伎町劇場で開演します。ラバーガール、真空ジェシカ、ザ・マミィたちが出演します。",
+      "detail": "1月21日の19時に、歌舞伎町劇場で開演します。ラバーガール、真空ジェシカ、ザ・マミィ、吉住たち10組が出演します。一般発売は1月2日12時から先着順です。",
       "expiresAt": "2027-01-21T15:00:00Z",
       "hasExactTime": false,
       "id": "E126F214-9FF9-5257-804B-2A8365EDC6A6",
@@ -1515,18 +1825,6 @@
       "sourceURL": "https://www.p-jinriki.com/news/2026/007126.php",
       "subject": "comedy.jinrikisha",
       "title": "人力舎ネタライブ「ルミナ」"
-    },
-    {
-      "detail": "12月31日の9時30分から18時まで、有明アリーナの外の物販テントで販売します。チケットがなくても購入できます。お守り、タオル、フラッグなどがあり、売り切れになる場合があります。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "E2900E50-4852-58D2-B4FA-47824898CEC1",
-      "kind": "event",
-      "publishedAt": "2026-12-25T15:00:00Z",
-      "publisher": "ももいろクローバーZ公式サイト",
-      "sourceURL": "https://www.momoclo.net/archives/news/261226_01",
-      "subject": "music.momoclo",
-      "title": "「第10回ももいろ歌合戦」グッズ会場販売"
     },
     {
       "detail": "GMOアリーナさいたまで2日間開かれます。6月26日は15時開場、17時開演、27日は14時開場、16時開演です。指定席は9,000円（税込）です。",
@@ -1600,19 +1898,6 @@
       "sourceURL": "https://shop.hololivepro.com/products/hololive_manzaivoicecollection_2026",
       "subject": "hololive",
       "title": "ホロライブ 聴き漫才ボイス2026"
-    },
-    {
-      "date": "2026-12-31T14:59:00Z",
-      "detail": "コンビニ決済を選ぶ場合の締切です。通販自体の締切とは異なります。",
-      "expiresAt": "2026-12-31T14:59:00Z",
-      "hasExactTime": true,
-      "id": "1C465037-8D1E-5111-955A-E387ED05E864",
-      "kind": "payment",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "publisher": "FRUITS ZIPPER公式",
-      "sourceURL": "https://fruitszipper.asobisystem.com/news/detail/100611",
-      "subject": "music.fruitszipper",
-      "title": "KAWAII LAB. クリスマスイベントほかのグッズ通販 コンビニ決済締切"
     },
     {
       "date": "2027-01-03T14:59:00Z",
@@ -2082,19 +2367,6 @@
       "title": "HAN ポスター"
     },
     {
-      "date": "2026-12-31T14:59:00Z",
-      "detail": "コンビニ決済を選ぶ場合の締切です。通販自体の締切とは異なります。",
-      "expiresAt": "2026-12-31T14:59:00Z",
-      "hasExactTime": true,
-      "id": "C79198F1-6ED2-511F-B818-ED0CD4D48274",
-      "kind": "payment",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "publisher": "CUTIE STREET公式",
-      "sourceURL": "https://cutiestreet.asobisystem.com/news/detail/100602",
-      "subject": "music.cutiestreet",
-      "title": "KAWAII LAB. クリスマスイベントほかのグッズ通販 コンビニ決済締切"
-    },
-    {
       "detail": "信州ブレイブウォリアーズのマスコットが、TOYOTA ARENA TOKYOに初めて来場します。会場ではコラボグッズも販売される予定です。",
       "expiresAt": "2027-02-15T15:00:00Z",
       "hasExactTime": false,
@@ -2118,19 +2390,6 @@
       "sourceURL": "https://grapecom.jp/information/news/tokyohoteison2027/",
       "subject": "comedy.grape.tokyo-hoteison",
       "title": "東京ホテイソン 全国ツアー2027 HP抽選先行"
-    },
-    {
-      "date": "2026-12-29T08:30:00Z",
-      "detail": "12月29日18時からの映画館上映の先着販売です。12月26日10時に始まり、ファンクラブ会員が対象です。",
-      "expiresAt": "2026-12-29T08:30:00Z",
-      "hasExactTime": true,
-      "id": "F4090577-270A-5C0C-9170-11D9F3567FD3",
-      "kind": "merchandise",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "publisher": "Mrs. GREEN APPLE公式",
-      "sourceURL": "https://mrsgreenapple.com/news/detail/23574",
-      "subject": "music.mrsGreenApple",
-      "title": "FCツアー ディレイビューイング 会員先着チケット"
     },
     {
       "date": "2027-01-17T14:59:00Z",
@@ -2171,18 +2430,6 @@
       "sourceURL": "https://www.nogizaka46.com/s/n46/news/detail/102534",
       "subject": "music.nogizaka46",
       "title": "『君ロス』オンラインミート＆グリート 第12次応募"
-    },
-    {
-      "detail": "12月31日の放送で「夜の踊り子」と「新宝島」を披露します。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "3FBC8CFF-5190-5D19-931B-007B52A5833E",
-      "kind": "event",
-      "publishedAt": "2026-12-23T15:00:00Z",
-      "publisher": "サカナクション公式サイト",
-      "sourceURL": "https://sakanaction.jp/news/detail/3404?categoryId=1%2C2",
-      "subject": "music.sakanaction",
-      "title": "「第77回NHK紅白歌合戦」出演"
     },
     {
       "date": "2027-01-07T14:59:00Z",
@@ -3378,19 +3625,6 @@
       "title": "シーズングリーティング2027グッズ 通信販売"
     },
     {
-      "date": "2026-12-31T14:59:00Z",
-      "detail": "コンビニ決済を選んだ場合の支払い期限です。",
-      "expiresAt": "2026-12-31T14:59:00Z",
-      "hasExactTime": true,
-      "id": "13FCF300-89CA-5752-8E7B-6C2220FEE66B",
-      "kind": "payment",
-      "publishedAt": "2026-12-20T09:58:03Z",
-      "publisher": "FRUITS ZIPPER",
-      "sourceURL": "https://fruitszipper.asobisystem.com/news/detail/99882",
-      "subject": "music.fruitszipper.noel",
-      "title": "早瀬ノエル 生誕祭グッズ コンビニ決済締切"
-    },
-    {
       "date": "2027-01-03T14:59:00Z",
       "detail": "2027年1月3日23:59までの期間限定通販。購入先は公式告知から確認できます。",
       "expiresAt": "2027-01-03T14:59:00Z",
@@ -3470,7 +3704,7 @@
       "title": "真夏の全国ツアー2027"
     },
     {
-      "detail": "2月17日から22日まで、2つのチームに分かれて全8公演を行います。チケット先行は12月27日12時に始まる予定です。",
+      "detail": "2月17日から22日まで、2つのチームに分かれて全8公演を行います。",
       "expiresAt": "2027-02-22T15:00:00Z",
       "hasExactTime": false,
       "id": "41064218-AFF8-5405-A45F-F71AE4EC7D7A",
@@ -3504,18 +3738,6 @@
       "sourceURL": "https://www.nogizaka46.com/s/n46/news/detail/102517",
       "subject": "music.nogizaka46.5ca1672c59eb5948",
       "title": "岡本姫奈 1st写真集「運命のふりをして」発売"
-    },
-    {
-      "detail": "思い出の写真を特設サイトから投稿できます。第一弾の応募は12月31日までです。投稿の前に、顔が写らないように画像を編集してください。",
-      "expiresAt": "2026-12-31T15:00:00Z",
-      "hasExactTime": false,
-      "id": "CDDDDE48-B56E-552E-B8C1-1F4036B66F0A",
-      "kind": "event",
-      "publishedAt": "2026-12-18T15:00:00Z",
-      "publisher": "乃木坂46公式",
-      "sourceURL": "https://www.nogizaka46.com/s/n46/news/detail/102524",
-      "subject": "music.nogizaka46",
-      "title": "15周年「FAN'S PHOTO GALLERY」写真募集"
     },
     {
       "additionalSubjectIDs": [
@@ -3636,18 +3858,6 @@
       "sourceURL": "https://www.sixtones.jp/news/486",
       "subject": "music.sixtones",
       "title": "「SixTONES STock」アフターコンテンツ公開"
-    },
-    {
-      "detail": "12月30日の公演が、全国の映画館で見られます。来場者には、うちわとポストカードのセットが配られます。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": false,
-      "id": "93E285B0-5ED8-5F9E-8C38-2E9B739EFC09",
-      "kind": "event",
-      "publishedAt": "2026-12-16T15:00:00Z",
-      "publisher": "BTS JAPAN OFFICIAL SITE",
-      "sourceURL": "https://bts-official.jp/news/d5404433cf3a",
-      "subject": "music.bts",
-      "title": "ジャカルタ公演 映画館で生中継"
     },
     {
       "date": "2027-01-21T13:00:00Z",
@@ -3910,19 +4120,6 @@
       "sourceURL": "https://kinggnu.jp/news/in.html?id=589372",
       "subject": "music.kingGnu",
       "title": "10周年ライブ「KICKOFF」オフィシャル先行"
-    },
-    {
-      "date": "2026-12-31T14:59:00Z",
-      "detail": "新しいグッズの受注販売です。公式オンラインストアで受け付けています。",
-      "expiresAt": "2026-12-31T14:59:00Z",
-      "hasExactTime": true,
-      "id": "975BB1D5-1F8D-5845-8749-5F745150E386",
-      "kind": "merchandise",
-      "publishedAt": "2026-12-13T15:00:00Z",
-      "publisher": "Official髭男dism公式",
-      "sourceURL": "https://higedan.com/news/3/",
-      "subject": "music.higedan",
-      "title": "スウェットとパスポートケース 受注販売"
     },
     {
       "date": "2027-01-12T14:59:00Z",
@@ -4444,18 +4641,6 @@
       "title": "雪花ラミィ 1st LIVE 現地2次先行"
     },
     {
-      "detail": "12月31日のCOUNTDOWN CONCERT 2026-2027にSixTONESが出演します。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": false,
-      "id": "A7FA05C2-5967-5F13-9772-BB62E061AAC9",
-      "kind": "event",
-      "publishedAt": "2026-11-28T15:00:00Z",
-      "publisher": "SixTONES公式",
-      "sourceURL": "https://www.sixtones.jp/news/482",
-      "subject": "music.sixtones",
-      "title": "年越しコンサート「STARTO to WORLD」出演"
-    },
-    {
       "date": "2027-01-11T14:59:00Z",
       "detail": "2次先行当選者の入金確認は1月8日15:00〜1月11日23:59。",
       "expiresAt": "2027-01-11T14:59:00Z",
@@ -4565,18 +4750,6 @@
       "title": "ネリッサ・レイヴンクロフト 誕生日記念2026"
     },
     {
-      "detail": "「Missing」が優秀作品賞を受賞しました。12月30日の17時30分から、TBS系で生放送されます。",
-      "expiresAt": "2026-12-30T15:00:00Z",
-      "hasExactTime": false,
-      "id": "2FB2F9BB-A319-5D3D-A53C-1140AD52931D",
-      "kind": "event",
-      "publishedAt": "2026-11-20T15:00:00Z",
-      "publisher": "BE:FIRST公式サイト",
-      "sourceURL": "https://befirst.tokyo/news/2026-recordaward/",
-      "subject": "music.befirst",
-      "title": "「第68回 日本レコード大賞」生放送"
-    },
-    {
       "detail": "約2年ぶりのアルバムが、2月10日に発売されます。",
       "expiresAt": "2027-02-10T15:00:00Z",
       "hasExactTime": false,
@@ -4587,18 +4760,6 @@
       "sourceURL": "https://www.sonymusic.co.jp/artist/creepynuts/info/588803",
       "subject": "music.creepyNuts",
       "title": "ニューアルバム発売"
-    },
-    {
-      "detail": "12月31日22:30頃より年越しカウントダウンライブを無料配信。配信時刻は予定。",
-      "expiresAt": "2027-01-01T15:00:00Z",
-      "hasExactTime": false,
-      "id": "414C8C5E-F44A-5C62-AEBB-DC9A72864A18",
-      "kind": "event",
-      "publishedAt": "2026-11-19T15:00:00Z",
-      "publisher": "ホロライブプロダクション",
-      "sourceURL": "https://hololive.hololivepro.com/news/20261120-02-87/",
-      "subject": "hololive",
-      "title": "hololive production COUNTDOWN LIVE 2026▷2027"
     },
     {
       "detail": "12月25日〜1月7日、東京駅一番街。ポップアップストアなどを予定。個別企画の参加条件は公式情報を確認。",
@@ -4694,7 +4855,7 @@
         "comedy.grape.tyuukenritu",
         "comedy.grape.ranjyatai"
       ],
-      "detail": "1月1日はティモンディやロケット団、2日は東京ホテイソンや忠犬立ハチ高、3日はランジャタイが出演します。前売券が残っているのは1日15時30分の回だけで、2日と3日は完売しました。",
+      "detail": "1月2日は東京ホテイソンや忠犬立ハチ高、3日はランジャタイが出演します。2日の13時と15時30分の回は、開演30分前から当日券を少数販売します。3日は完売し、当日券はありません。",
       "expiresAt": "2027-01-03T15:00:00Z",
       "hasExactTime": false,
       "id": "DFD91FB5-9A43-5EC8-80D4-87ECAD58C933",
@@ -4760,7 +4921,7 @@
       "title": "「紙らくパック」レシート応募キャンペーン"
     }
   ],
-  "revisionAt": "2026-12-28T22:40:55Z",
+  "revisionAt": "2027-01-02T00:29:37Z",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T10:33:47Z"
+  "updatedAt": "2027-01-02T00:01:35Z"
 }
